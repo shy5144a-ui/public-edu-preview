@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>교육 문의 | 벨류업컨설팅</title>
+  <meta name="description" content="공공기관 맞춤형 교육 제안서 및 견적을 요청하실 수 있는 벨류업컨설팅 문의 페이지입니다.">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">본문 바로가기</a>
+
+  <header class="site-header solid-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="벨류업컨설팅 홈">
+        <svg class="brand-emblem" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="vuGrad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#06b6d4"/>
+              <stop offset="55%" stop-color="#2563eb"/>
+              <stop offset="100%" stop-color="#4f46e5"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#vuGrad)"/>
+          <path d="M14 17l10 15 10-15" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="24" cy="14" r="3.2" fill="#a7f3d0"/>
+        </svg>
+        <span class="brand-text">
+          <strong>벨류업컨설팅</strong>
+          <small>공공기관 맞춤 교육 · 컨설팅</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="주 메뉴">
+        <ul class="nav-list" id="navList">
+          <li><a href="about.html">회사 소개</a></li>
+          <li><a href="programs.html">핵심 교육과정</a></li>
+          <li><a href="cases.html">수행실적</a></li>
+          <li><a href="process.html">진행절차</a></li>
+          <li><a href="inquiry.html" class="active" aria-current="page">교육 문의</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navList" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="index.html">홈</a>
+          <span>/</span>
+          <span>교육 문의</span>
+        </nav>
+        <h1>교육 문의 및 제안서 요청</h1>
+        <p>연간 교육계획 수립, 단기 특강, 위탁교육 등 기관 상황에 맞는 최적의 교육안을 제안해 드립니다.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container inquiry-grid">
+        <div>
+          <span class="section-eyebrow">문의 안내</span>
+          <h2 style="margin: 0 0 10px;">신속하고 정확한 행정 지원</h2>
+          <p style="margin: 0; color: var(--text-muted); font-size: 0.95rem;">
+            문의를 남겨주시면 담당자가 기관의 예산·대상·일정에 맞춰 제안서와 표준 견적서를 준비해 회신드립니다.
+          </p>
+
+          <dl class="contact-list">
+            <div>
+              <dt>대표 문의</dt>
+              <dd>02-0000-0000 (평일 09:00 ~ 18:00)</dd>
+            </div>
+            <div>
+              <dt>전자우편</dt>
+              <dd>edu@valueup-consulting.kr</dd>
+            </div>
+            <div>
+              <dt>행정 서류 지원</dt>
+              <dd>사업자등록증, 통장사본, 강사이력서, 비교견적서, 결과보고서 즉시 발급</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="inquiry-form" id="inquiryForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="orgName">기관명 <span class="req">*</span></label>
+              <input type="text" id="orgName" name="orgName" placeholder="예: OO시청 / OO공단" required>
+            </div>
+            <div class="form-group">
+              <label for="managerName">담당자 성함 / 직급 <span class="req">*</span></label>
+              <input type="text" id="managerName" name="managerName" placeholder="예: 김민수 주무관" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">연락처 <span class="req">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="02-000-0000 또는 010-0000-0000" required>
+            </div>
+            <div class="form-group">
+              <label for="email">전자우편 <span class="req">*</span></label>
+              <input type="email" id="email" name="email" placeholder="예: name@korea.kr" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="programSelect">희망 교육 분야</label>
+              <select id="programSelect" name="programSelect">
+                <option value="청렴 · 법정의무교육">청렴 · 법정의무교육</option>
+                <option value="인공지능 · 디지털 행정 실무">인공지능 · 디지털 행정 실무</option>
+                <option value="중간관리자 공공 리더십">중간관리자 공공 리더십</option>
+                <option value="특이민원 대응 및 감정회복">특이민원 대응 및 감정회복</option>
+                <option value="신규 임용자 공직가치 및 보고서">신규 임용자 공직가치 및 보고서</option>
+                <option value="4대 폭력 예방 및 갑질 근절">4대 폭력 예방 및 갑질 근절</option>
+                <option value="기관 맞춤형 신규 과정 설계">기관 맞춤형 신규 과정 설계</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="headcount">예상 인원 / 희망 일정</label>
+              <input type="text" id="headcount" name="headcount" placeholder="예: 50명 / 2026년 하반기">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">상세 문의 내용</label>
+            <textarea id="message" name="message" rows="4" placeholder="교육 목적, 대상 직급, 운영 방식(대면/화상) 등 요청 사항을 자유롭게 남겨주세요."></textarea>
+          </div>
+
+          <label class="checkbox-label">
+            <input type="checkbox" id="privacyAgree" required>
+            <span>교육 상담 및 제안서 회신을 위한 개인정보 수집·이용에 동의합니다. (필수)</span>
+          </label>
+
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+
+          <button type="submit" class="btn btn-primary btn-block">교육 제안서 및 견적 요청하기</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-links">
+          <a href="inquiry.html">개인정보처리방침</a>
+          <span>|</span>
+          <a href="inquiry.html">이메일무단수집거부</a>
+        </div>
+        <p class="footer-meta">
+          벨류업컨설팅 | 대표자: 홍길동 | 사업자등록번호: 000-00-00000 | 주소: 서울특별시 종로구 세종대로 000, 0층<br>
+          대표전화: 02-0000-0000 | 전자우편: edu@valueup-consulting.kr | 저작권 © 2026 벨류업컨설팅. 모든 권리 보유.
+        </p>
+      </div>
+      <select class="family-select" id="familySiteSelect" aria-label="관련 사이트 바로가기">
+        <option value="">관련 사이트 바로가기</option>
+        <option value="https://www.acrc.go.kr">국민권익위원회</option>
+        <option value="https://www.mpm.go.kr">인사혁신처</option>
+        <option value="https://www.g2b.go.kr">나라장터</option>
+        <option value="https://www.mois.go.kr">행정안전부</option>
+      </select>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

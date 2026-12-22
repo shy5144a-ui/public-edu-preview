@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>수행실적 | 벨류업컨설팅</title>
+  <meta name="description" content="중앙행정기관, 지자체, 공기업 및 준정부기관 대상 벨류업컨설팅의 주요 교육 수행실적을 확인합니다.">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">본문 바로가기</a>
+
+  <header class="site-header solid-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="벨류업컨설팅 홈">
+        <svg class="brand-emblem" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="vuGrad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#06b6d4"/>
+              <stop offset="55%" stop-color="#2563eb"/>
+              <stop offset="100%" stop-color="#4f46e5"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#vuGrad)"/>
+          <path d="M14 17l10 15 10-15" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="24" cy="14" r="3.2" fill="#a7f3d0"/>
+        </svg>
+        <span class="brand-text">
+          <strong>벨류업컨설팅</strong>
+          <small>공공기관 맞춤 교육 · 컨설팅</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="주 메뉴">
+        <ul class="nav-list" id="navList">
+          <li><a href="about.html">회사 소개</a></li>
+          <li><a href="programs.html">핵심 교육과정</a></li>
+          <li><a href="cases.html" class="active" aria-current="page">수행실적</a></li>
+          <li><a href="process.html">진행절차</a></li>
+          <li><a href="inquiry.html">교육 문의</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navList" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="index.html">홈</a>
+          <span>/</span>
+          <span>수행실적</span>
+        </nav>
+        <h1>주요 공공기관 수행실적</h1>
+        <p>중앙부처부터 광역·기초지자체, 공기업까지 다양한 공공 조직과 함께 현장의 성과를 만들고 있습니다.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cards-3">
+          <article class="card">
+            <span class="card-num">광역지방자치단체</span>
+            <h3>생성형 인공지능 행정실무 역량강화 위탁 운영</h3>
+            <p>소속 공무원 대상 1일 실습형 워크숍을 설계·운영하여 행정 문서 작성 시간 단축 및 만족도 4.91점을 기록했습니다.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-num">준정부기관</span>
+            <h3>고위직·실무직 맞춤형 청렴 및 이해충돌 예방 교육</h3>
+            <p>기관 자체 감사 사례를 사전 분석해 직군별 맞춤 교안을 제작하고, 종합청렴도 평가 대비 결과보고서를 제공했습니다.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-num">기초지자체 · 공단</span>
+            <h3>민원 담당자 특이민원 응대 및 회복탄력성 워크숍</h3>
+            <p>대민 부서 실무자 대상 역할극 기반 대응 훈련과 심리 회복 과정을 결합해 높은 현장 호응을 얻었습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="archive-header-row">
+          <div class="section-header" style="margin-bottom: 0;">
+            <span class="section-eyebrow">출강 · 위탁 이력</span>
+            <h2>최근 주요 출강 · 위탁 이력</h2>
+            <p id="archiveSubtitle">기관명 비공개 기준에 따라 주요 수행 분야와 규모를 요약해 안내합니다.</p>
+          </div>
+          <div class="archive-toolbar admin-only hidden" id="archiveToolbar">
+            <span class="admin-badge">관리자 모드</span>
+            <button type="button" class="btn btn-primary btn-sm" id="toggleRecordFormBtn">+ 이력 직접 입력</button>
+            <label class="btn btn-secondary btn-sm file-upload-label" for="recordFileInput">파일 업로드</label>
+            <input type="file" id="recordFileInput" accept=".csv,.json" hidden>
+            <button type="button" class="btn btn-secondary btn-sm" id="downloadTemplateBtn">양식 내려받기</button>
+            <button type="button" class="btn btn-primary btn-sm" id="exportJsonBtn">저장 파일 내려받기 (records.json)</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="resetRecordsBtn">원본 불러오기</button>
+            <a href="cases.html" class="btn btn-secondary btn-sm">일반 화면 보기</a>
+          </div>
+        </div>
+
+        <form class="record-editor-form admin-only hidden" id="recordEditorForm" novalidate>
+          <div class="record-form-grid">
+            <div class="form-group">
+              <label for="recYear">연도 <span class="req">*</span></label>
+              <input type="text" id="recYear" placeholder="예: 2026" required>
+            </div>
+            <div class="form-group">
+              <label for="recOrg">기관 유형 <span class="req">*</span></label>
+              <input type="text" id="recOrg" placeholder="예: 광역자치단체 인재개발원" required>
+            </div>
+            <div class="form-group">
+              <label for="recCourse">교육 과정명 <span class="req">*</span></label>
+              <input type="text" id="recCourse" placeholder="예: 생성형 인공지능 보고서 실무" required>
+            </div>
+            <div class="form-group">
+              <label for="recScale">대상 및 규모 <span class="req">*</span></label>
+              <input type="text" id="recScale" placeholder="예: 실무자 80명 (2기수)" required>
+            </div>
+            <div class="form-group">
+              <label for="recScore">만족도</label>
+              <input type="text" id="recScore" placeholder="예: 4.90 / 5.0">
+            </div>
+          </div>
+          <div class="record-form-actions">
+            <button type="submit" class="btn btn-primary btn-sm">이력 등록하기</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="cancelRecordFormBtn">닫기</button>
+          </div>
+        </form>
+
+        <p class="record-status admin-only hidden" id="recordStatus" role="status" aria-live="polite"></p>
+
+        <div class="table-wrap">
+          <table class="record-table">
+            <thead>
+              <tr>
+                <th>연도</th>
+                <th>기관 유형</th>
+                <th>교육 과정명</th>
+                <th>대상 및 규모</th>
+                <th>만족도</th>
+                <th class="admin-only hidden" id="recordActionHead" style="width: 74px; text-align: center;">관리</th>
+              </tr>
+            </thead>
+            <tbody id="recordTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-links">
+          <a href="inquiry.html">개인정보처리방침</a>
+          <span>|</span>
+          <a href="inquiry.html">이메일무단수집거부</a>
+        </div>
+        <p class="footer-meta">
+          벨류업컨설팅 | 대표자: 홍길동 | 사업자등록번호: 000-00-00000 | 주소: 서울특별시 종로구 세종대로 000, 0층<br>
+          대표전화: 02-0000-0000 | 전자우편: edu@valueup-consulting.kr | 저작권 © 2026 벨류업컨설팅. 모든 권리 보유.
+        </p>
+      </div>
+      <select class="family-select" id="familySiteSelect" aria-label="관련 사이트 바로가기">
+        <option value="">관련 사이트 바로가기</option>
+        <option value="https://www.acrc.go.kr">국민권익위원회</option>
+        <option value="https://www.mpm.go.kr">인사혁신처</option>
+        <option value="https://www.g2b.go.kr">나라장터</option>
+        <option value="https://www.mois.go.kr">행정안전부</option>
+      </select>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
