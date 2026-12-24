@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>새소식 · 교육현장 관리자 | 밸류업컨설팅</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">본문 바로가기</a>
+
+  <header class="site-header solid-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="밸류업컨설팅 홈">
+        <img src="images/brand-logo.png" alt="밸류업컨설팅 - 개인과 조직의 가치를 높이는 교육" class="brand-logo-img">
+      </a>
+
+      <nav class="main-nav" aria-label="주 메뉴">
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html">메인 화면 보기</a></li>
+          <li><a href="cases.html?admin=1">수행실적 관리</a></li>
+          <li><a href="admin.html" class="active" aria-current="page">새소식·사진 관리</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navList"
+        aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="index.html">홈</a>
+          <span>/</span>
+          <span>새소식 · 교육현장 관리자</span>
+        </nav>
+        <h1>새소식 · 교육현장 사진 관리</h1>
+        <p>관리자 계정으로 로그인하면 메인 화면의 새소식과 교육 현장 사진을 바로 올리고 삭제할 수 있습니다.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" id="adminConsole">
+        <!-- 1. Supabase 설정 안내 (supabase-config.js 미입력 시 표시) -->
+        <div class="admin-panel hidden" id="adminConfigNotice">
+          <span class="admin-badge">초기 설정 필요</span>
+          <h2 style="margin: 12px 0 10px;">Supabase 연결 정보를 입력해 주세요</h2>
+          <p style="margin: 0 0 16px; color: var(--text-muted);">
+            <code>homepage_11/supabase-config.js</code> 파일에 Supabase 프로젝트의 <strong>Project URL</strong>과
+            <strong>Publishable(anon) Key</strong>를 입력하면 바로 로그인해 사용하실 수 있습니다.
+          </p>
+          <ol class="admin-steps">
+            <li>Supabase 대시보드 → <strong>SQL Editor</strong>에서 <code>supabase-setup.sql</code> 실행</li>
+            <li><strong>Authentication → Users → Add user</strong>에서 관리자 이메일·비밀번호 생성</li>
+            <li><code>supabase-setup.sql</code> 맨 아래 관리자 등록 SQL 1회 실행</li>
+            <li><code>supabase-config.js</code>에 <code>url</code>과 <code>publishableKey</code> 붙여넣기</li>
+          </ol>
+        </div>
+
+        <!-- 2. 관리자 로그인 카드 -->
+        <div class="admin-panel admin-login-box" id="adminLoginCard">
+          <span class="admin-badge">관리자 로그인</span>
+          <h2 style="margin: 12px 0 18px;">밸류업컨설팅 관리자 로그인</h2>
+          <form id="adminLoginForm" novalidate>
+            <div class="form-group">
+              <label for="adminEmail">관리자 이메일 <span class="req">*</span></label>
+              <input type="email" id="adminEmail" placeholder="예: edu@valueup-consulting.kr" autocomplete="username" required>
+            </div>
+            <div class="form-group">
+              <label for="adminPassword">비밀번호 <span class="req">*</span></label>
+              <input type="password" id="adminPassword" placeholder="비밀번호 입력" autocomplete="current-password" required>
+            </div>
+            <p class="form-feedback" id="adminLoginStatus" role="status" aria-live="polite"></p>
+            <button type="submit" class="btn btn-primary btn-block">관리자 로그인</button>
+          </form>
+        </div>
+
+        <!-- 3. 로그인 완료 후 관리 대시보드 -->
+        <div class="hidden" id="adminDashboard">
+          <div class="admin-topbar">
+            <div>
+              <span class="admin-badge">로그인됨</span>
+              <strong id="adminUserEmail" style="margin-left: 8px; color: var(--ink);"></strong>
+            </div>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+              <a href="index.html" class="btn btn-secondary btn-sm">메인 화면 확인 →</a>
+              <button type="button" class="btn btn-secondary btn-sm" id="adminLogoutBtn">로그아웃</button>
+            </div>
+          </div>
+
+          <div class="admin-grid">
+            <!-- 새소식 관리 -->
+            <div class="admin-panel">
+              <h2 class="admin-panel-title">새소식 등록 · 관리</h2>
+              <form id="adminNewsForm" novalidate>
+                <div class="form-group">
+                  <label for="newsTitle">새소식 제목 <span class="req">*</span></label>
+                  <input type="text" id="newsTitle" placeholder="예: 2026년 하반기 AI 행정 실무 과정 개설 안내" required>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="newsDate">날짜 <span class="req">*</span></label>
+                    <input type="text" id="newsDate" placeholder="예: 2026.04" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="newsLink">클릭 시 이동 페이지</label>
+                    <select id="newsLink">
+                      <option value="programs.html?category=ai">교육과정 (AI·디지털 행정)</option>
+                      <option value="programs.html?category=integrity">교육과정 (청렴·법정의무)</option>
+                      <option value="programs.html?category=workshop">교육과정 (신규자·부서 워크숍)</option>
+                      <option value="programs.html?category=healing">교육과정 (민원·감정회복)</option>
+                      <option value="cases.html">수행실적 페이지</option>
+                      <option value="process.html">진행절차 페이지</option>
+                      <option value="inquiry.html">교육 문의 페이지</option>
+                    </select>
+                  </div>
+                </div>
+                <p class="form-feedback" id="adminNewsStatus" role="status" aria-live="polite"></p>
+                <button type="submit" class="btn btn-primary btn-block">새소식 등록하기</button>
+              </form>
+
+              <h3 class="admin-sub-title">현재 게시 중인 새소식</h3>
+              <ul class="admin-list" id="adminNewsList"></ul>
+            </div>
+
+            <!-- 교육 현장 사진 업로드 · 관리 -->
+            <div class="admin-panel">
+              <h2 class="admin-panel-title">교육 현장 사진 업로드 · 관리</h2>
+              <form id="adminGalleryForm" novalidate>
+                <div class="form-group">
+                  <label for="galleryTitle">사진 제목 (카드 캡션) <span class="req">*</span></label>
+                  <input type="text" id="galleryTitle" placeholder="예: OO시청 생성형 AI 보고서 실습" required>
+                </div>
+                <div class="form-group">
+                  <label for="galleryFile">사진 파일 선택 (JPG · PNG · WEBP, 최대 5MB) <span class="req">*</span></label>
+                  <input type="file" id="galleryFile" accept="image/jpeg,image/png,image/webp" required>
+                </div>
+                <div class="form-group">
+                  <label for="galleryLink">클릭 시 이동 페이지</label>
+                  <select id="galleryLink">
+                    <option value="cases.html">수행실적 페이지</option>
+                    <option value="programs.html">교육과정 페이지</option>
+                    <option value="inquiry.html">교육 문의 페이지</option>
+                  </select>
+                </div>
+                <p class="form-feedback" id="adminGalleryStatus" role="status" aria-live="polite"></p>
+                <button type="submit" class="btn btn-accent btn-block">교육 현장 사진 업로드하기</button>
+              </form>
+
+              <h3 class="admin-sub-title">현재 게시 중인 교육 현장 사진</h3>
+              <div class="admin-gallery-grid" id="adminGalleryList"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-meta">
+          밸류업컨설팅 관리자 페이지 | 대표자: 권은주 | 대표전화: 010-2378-3633
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
+  <script src="supabase-config.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>

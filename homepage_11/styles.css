@@ -1635,6 +1635,141 @@ a {
   border-radius: var(--radius-sm);
 }
 
+/* ==========================================================================
+   Supabase Admin Console (admin.html)
+   ========================================================================== */
+.hidden {
+  display: none !important;
+}
+
+.admin-panel {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+}
+
+.admin-login-box {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.admin-steps {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 8px;
+  color: var(--text);
+}
+
+.admin-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 16px 22px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.admin-panel-title {
+  margin: 0 0 20px;
+  font-size: 1.28rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.admin-sub-title {
+  margin: 28px 0 14px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.admin-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.admin-list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.admin-item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.admin-item-info strong {
+  font-size: 0.94rem;
+  color: var(--ink);
+  word-break: keep-all;
+}
+
+.admin-item-info span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.admin-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.admin-gallery-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.admin-gallery-item img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.admin-gallery-item strong {
+  font-size: 0.88rem;
+  color: var(--ink);
+}
+
+.admin-empty {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
 /* Footer */
 .site-footer {
   background: #f4faf9;
@@ -1689,7 +1824,8 @@ a {
 /* 1. 태블릿 (1024px 이하) */
 @media (max-width: 1024px) {
   .navy-band-inner,
-  .inquiry-grid {
+  .inquiry-grid,
+  .admin-grid {
     grid-template-columns: 1fr;
   }
 

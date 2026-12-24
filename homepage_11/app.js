@@ -181,66 +181,416 @@ document.addEventListener("DOMContentLoaded", () => {
     startAuto();
   }
 
-  // Dynamic News & Education Field Gallery Loader (news-gallery.json -> index.html)
+  // Shared Supabase client helper (only active when supabase-config.js is filled)
+  const getSupabaseConfig = () => {
+    const cfg = window.VALUEUP_SUPABASE_CONFIG || {};
+    return {
+      url: String(cfg.url || "").trim(),
+      key: String(cfg.publishableKey || "").trim(),
+      bucket: String(cfg.galleryBucket || "gallery-images").trim() || "gallery-images",
+    };
+  };
+
+  let cachedSupabase = null;
+  const getSupabaseClient = () => {
+    if (cachedSupabase) return cachedSupabase;
+    const { url, key } = getSupabaseConfig();
+    if (!url || !key || !window.supabase || typeof window.supabase.createClient !== "function") {
+      return null;
+    }
+    cachedSupabase = window.supabase.createClient(url, key);
+    return cachedSupabase;
+  };
+
+  // Dynamic News & Education Field Gallery Loader (Supabase -> fallback to news-gallery.json)
   const newsListEl = document.getElementById("newsList");
   const galleryThumbsEl = document.getElementById("galleryThumbs");
 
+  const renderNewsList = (items) => {
+    if (!newsListEl || !Array.isArray(items) || !items.length) return;
+    newsListEl.innerHTML = "";
+    items.forEach((item) => {
+      const li = document.createElement("li");
+      const a = document.createElement("a");
+      a.href = item.link || "cases.html";
+
+      const span = document.createElement("span");
+      const titleText = String(item.title || "").trim();
+      span.textContent = titleText.startsWith("-") ? titleText : `- ${titleText}`;
+
+      const time = document.createElement("time");
+      time.textContent = item.published_date || item.date || "";
+
+      a.appendChild(span);
+      a.appendChild(time);
+      li.appendChild(a);
+      newsListEl.appendChild(li);
+    });
+  };
+
+  const renderGalleryList = (items) => {
+    if (!galleryThumbsEl || !Array.isArray(items) || !items.length) return;
+    galleryThumbsEl.innerHTML = "";
+    items.forEach((item) => {
+      const card = document.createElement("a");
+      card.href = item.link || "cases.html";
+      card.className = "gallery-card";
+
+      const imgWrap = document.createElement("div");
+      imgWrap.className = "gallery-img-wrap";
+
+      const img = document.createElement("img");
+      img.src = item.image_url || item.image || "";
+      img.alt = item.alt_text || item.alt || item.title || "교육 현장 사진";
+
+      const caption = document.createElement("span");
+      caption.className = "gallery-caption";
+      caption.textContent = item.title || "";
+
+      imgWrap.appendChild(img);
+      card.appendChild(imgWrap);
+      card.appendChild(caption);
+      galleryThumbsEl.appendChild(card);
+    });
+  };
+
   if (newsListEl || galleryThumbsEl) {
     (async () => {
-      try {
-        const res = await fetch(`news-gallery.json?t=${Date.now()}`);
-        if (!res.ok) return;
-        const data = await res.json();
+      let loadedFromSupabase = false;
+      const sb = getSupabaseClient();
 
-        if (newsListEl && Array.isArray(data.news) && data.news.length) {
-          newsListEl.innerHTML = "";
-          data.news.forEach((item) => {
-            const li = document.createElement("li");
-            const a = document.createElement("a");
-            a.href = item.link || "cases.html";
+      if (sb) {
+        try {
+          const [newsRes, galleryRes] = await Promise.all([
+            sb
+              .from("news_items")
+              .select("id, title, published_date, link")
+              .order("sort_order", { ascending: true })
+              .order("id", { ascending: false })
+              .limit(8),
+            sb
+              .from("gallery_items")
+              .select("id, title, image_url, alt_text, link")
+              .order("sort_order", { ascending: true })
+              .order("id", { ascending: false })
+              .limit(8),
+          ]);
 
-            const span = document.createElement("span");
-            const titleText = String(item.title || "").trim();
-            span.textContent = titleText.startsWith("-") ? titleText : `- ${titleText}`;
-
-            const time = document.createElement("time");
-            time.textContent = item.date || "";
-
-            a.appendChild(span);
-            a.appendChild(time);
-            li.appendChild(a);
-            newsListEl.appendChild(li);
-          });
+          if (!newsRes.error && Array.isArray(newsRes.data) && newsRes.data.length) {
+            renderNewsList(newsRes.data);
+            loadedFromSupabase = true;
+          }
+          if (!galleryRes.error && Array.isArray(galleryRes.data) && galleryRes.data.length) {
+            renderGalleryList(galleryRes.data);
+            loadedFromSupabase = true;
+          }
+        } catch {
+          // Fall back to news-gallery.json below
         }
+      }
 
-        if (galleryThumbsEl && Array.isArray(data.gallery) && data.gallery.length) {
-          galleryThumbsEl.innerHTML = "";
-          data.gallery.forEach((item) => {
-            const card = document.createElement("a");
-            card.href = item.link || "cases.html";
-            card.className = "gallery-card";
-
-            const imgWrap = document.createElement("div");
-            imgWrap.className = "gallery-img-wrap";
-
-            const img = document.createElement("img");
-            img.src = item.image || "";
-            img.alt = item.alt || item.title || "교육 현장 사진";
-
-            const caption = document.createElement("span");
-            caption.className = "gallery-caption";
-            caption.textContent = item.title || "";
-
-            imgWrap.appendChild(img);
-            card.appendChild(imgWrap);
-            card.appendChild(caption);
-            galleryThumbsEl.appendChild(card);
-          });
+      if (!loadedFromSupabase) {
+        try {
+          const res = await fetch(`news-gallery.json?t=${Date.now()}`);
+          if (!res.ok) return;
+          const data = await res.json();
+          if (Array.isArray(data.news) && data.news.length) renderNewsList(data.news);
+          if (Array.isArray(data.gallery) && data.gallery.length) renderGalleryList(data.gallery);
+        } catch {
+          // Keep static HTML fallback when opened directly via file://
         }
-      } catch {
-        // Keep static HTML fallback when opened directly via file://
       }
     })();
+  }
+
+  // Supabase Admin Console (admin.html: News & Gallery Photo Upload Manager)
+  const adminConsole = document.getElementById("adminConsole");
+  if (adminConsole) {
+    const configNotice = document.getElementById("adminConfigNotice");
+    const loginCard = document.getElementById("adminLoginCard");
+    const loginForm = document.getElementById("adminLoginForm");
+    const loginStatus = document.getElementById("adminLoginStatus");
+    const dashboard = document.getElementById("adminDashboard");
+    const userEmailEl = document.getElementById("adminUserEmail");
+    const logoutBtn = document.getElementById("adminLogoutBtn");
+
+    const newsForm = document.getElementById("adminNewsForm");
+    const newsStatus = document.getElementById("adminNewsStatus");
+    const newsManageList = document.getElementById("adminNewsList");
+
+    const galleryForm = document.getElementById("adminGalleryForm");
+    const galleryStatus = document.getElementById("adminGalleryStatus");
+    const galleryManageList = document.getElementById("adminGalleryList");
+
+    const sb = getSupabaseClient();
+    const { bucket } = getSupabaseConfig();
+
+    const setMsg = (el, text, isError = false) => {
+      if (!el) return;
+      el.textContent = text;
+      el.className = isError ? "form-feedback error" : "form-feedback success";
+      if (!text) el.className = "form-feedback";
+    };
+
+    if (!sb) {
+      if (configNotice) configNotice.classList.remove("hidden");
+      if (loginCard) loginCard.classList.add("hidden");
+      if (dashboard) dashboard.classList.add("hidden");
+    } else {
+      const loadAdminLists = async () => {
+        const [newsRes, galleryRes] = await Promise.all([
+          sb
+            .from("news_items")
+            .select("id, title, published_date, link")
+            .order("sort_order", { ascending: true })
+            .order("id", { ascending: false }),
+          sb
+            .from("gallery_items")
+            .select("id, title, image_url, storage_path, link")
+            .order("sort_order", { ascending: true })
+            .order("id", { ascending: false }),
+        ]);
+
+        if (newsManageList) {
+          newsManageList.innerHTML = "";
+          if (newsRes.error) {
+            setMsg(newsStatus, `새소식 불러오기 오류: ${newsRes.error.message}`, true);
+          } else if (!newsRes.data.length) {
+            const li = document.createElement("li");
+            li.className = "admin-empty";
+            li.textContent = "등록된 새소식이 없습니다.";
+            newsManageList.appendChild(li);
+          } else {
+            newsRes.data.forEach((item) => {
+              const li = document.createElement("li");
+              li.className = "admin-list-item";
+
+              const info = document.createElement("div");
+              info.className = "admin-item-info";
+              const titleEl = document.createElement("strong");
+              titleEl.textContent = item.title;
+              const metaEl = document.createElement("span");
+              metaEl.textContent = `${item.published_date} · ${item.link}`;
+              info.appendChild(titleEl);
+              info.appendChild(metaEl);
+
+              const delBtn = document.createElement("button");
+              delBtn.type = "button";
+              delBtn.className = "btn-delete-row";
+              delBtn.textContent = "삭제";
+              delBtn.addEventListener("click", async () => {
+                if (!window.confirm(`"${item.title}" 새소식을 삭제할까요?`)) return;
+                const { error } = await sb.from("news_items").delete().eq("id", item.id);
+                if (error) {
+                  setMsg(newsStatus, `삭제 실패: ${error.message}`, true);
+                } else {
+                  setMsg(newsStatus, "새소식을 삭제했습니다.");
+                  await loadAdminLists();
+                }
+              });
+
+              li.appendChild(info);
+              li.appendChild(delBtn);
+              newsManageList.appendChild(li);
+            });
+          }
+        }
+
+        if (galleryManageList) {
+          galleryManageList.innerHTML = "";
+          if (galleryRes.error) {
+            setMsg(galleryStatus, `교육 현장 불러오기 오류: ${galleryRes.error.message}`, true);
+          } else if (!galleryRes.data.length) {
+            const empty = document.createElement("p");
+            empty.className = "admin-empty";
+            empty.textContent = "등록된 교육 현장 사진이 없습니다.";
+            galleryManageList.appendChild(empty);
+          } else {
+            galleryRes.data.forEach((item) => {
+              const card = document.createElement("div");
+              card.className = "admin-gallery-item";
+
+              const img = document.createElement("img");
+              img.src = item.image_url;
+              img.alt = item.title;
+
+              const titleEl = document.createElement("strong");
+              titleEl.textContent = item.title;
+
+              const delBtn = document.createElement("button");
+              delBtn.type = "button";
+              delBtn.className = "btn-delete-row";
+              delBtn.textContent = "삭제";
+              delBtn.addEventListener("click", async () => {
+                if (!window.confirm(`"${item.title}" 교육 현장 사진을 삭제할까요?`)) return;
+                const { error } = await sb.from("gallery_items").delete().eq("id", item.id);
+                if (error) {
+                  setMsg(galleryStatus, `삭제 실패: ${error.message}`, true);
+                  return;
+                }
+                if (item.storage_path) {
+                  await sb.storage.from(bucket).remove([item.storage_path]);
+                }
+                setMsg(galleryStatus, "교육 현장 사진을 삭제했습니다.");
+                await loadAdminLists();
+              });
+
+              card.appendChild(img);
+              card.appendChild(titleEl);
+              card.appendChild(delBtn);
+              galleryManageList.appendChild(card);
+            });
+          }
+        }
+      };
+
+      const syncAuthState = async () => {
+        const { data } = await sb.auth.getSession();
+        const session = data && data.session;
+        if (!session) {
+          if (loginCard) loginCard.classList.remove("hidden");
+          if (dashboard) dashboard.classList.add("hidden");
+          return;
+        }
+
+        const { data: adminRow } = await sb
+          .from("site_admins")
+          .select("user_id")
+          .eq("user_id", session.user.id)
+          .maybeSingle();
+
+        if (!adminRow) {
+          await sb.auth.signOut();
+          setMsg(
+            loginStatus,
+            "관리자 권한이 등록되지 않은 계정입니다. supabase-setup.sql 맨 아래 관리자 등록 SQL을 실행해 주세요.",
+            true
+          );
+          if (loginCard) loginCard.classList.remove("hidden");
+          if (dashboard) dashboard.classList.add("hidden");
+          return;
+        }
+
+        if (userEmailEl) userEmailEl.textContent = session.user.email || "";
+        if (loginCard) loginCard.classList.add("hidden");
+        if (dashboard) dashboard.classList.remove("hidden");
+        await loadAdminLists();
+      };
+
+      if (loginForm) {
+        loginForm.addEventListener("submit", async (event) => {
+          event.preventDefault();
+          const email = document.getElementById("adminEmail").value.trim();
+          const password = document.getElementById("adminPassword").value;
+          if (!email || !password) {
+            setMsg(loginStatus, "이메일과 비밀번호를 모두 입력해 주세요.", true);
+            return;
+          }
+          setMsg(loginStatus, "로그인 확인 중...");
+          const { error } = await sb.auth.signInWithPassword({ email, password });
+          if (error) {
+            setMsg(loginStatus, `로그인 실패: ${error.message}`, true);
+          } else {
+            setMsg(loginStatus, "");
+            loginForm.reset();
+            await syncAuthState();
+          }
+        });
+      }
+
+      if (logoutBtn) {
+        logoutBtn.addEventListener("click", async () => {
+          await sb.auth.signOut();
+          await syncAuthState();
+        });
+      }
+
+      if (newsForm) {
+        newsForm.addEventListener("submit", async (event) => {
+          event.preventDefault();
+          const title = document.getElementById("newsTitle").value.trim();
+          const publishedDate = document.getElementById("newsDate").value.trim();
+          const link = document.getElementById("newsLink").value.trim() || "cases.html";
+
+          if (!title || !publishedDate) {
+            setMsg(newsStatus, "제목과 날짜(예: 2026.04)를 입력해 주세요.", true);
+            return;
+          }
+
+          setMsg(newsStatus, "새소식을 등록하는 중...");
+          const { error } = await sb.from("news_items").insert([
+            { title, published_date: publishedDate, link, sort_order: 0 },
+          ]);
+
+          if (error) {
+            setMsg(newsStatus, `등록 실패: ${error.message}`, true);
+          } else {
+            newsForm.reset();
+            setMsg(newsStatus, "새소식이 등록되었습니다! 메인 화면에 즉시 반영됩니다.");
+            await loadAdminLists();
+          }
+        });
+      }
+
+      if (galleryForm) {
+        galleryForm.addEventListener("submit", async (event) => {
+          event.preventDefault();
+          const title = document.getElementById("galleryTitle").value.trim();
+          const link = document.getElementById("galleryLink").value.trim() || "cases.html";
+          const fileInput = document.getElementById("galleryFile");
+          const file = fileInput && fileInput.files && fileInput.files[0];
+
+          if (!title || !file) {
+            setMsg(galleryStatus, "사진 제목과 이미지 파일을 모두 선택해 주세요.", true);
+            return;
+          }
+          if (file.size > 5 * 1024 * 1024) {
+            setMsg(galleryStatus, "이미지 파일 크기는 5MB 이하만 업로드할 수 있습니다.", true);
+            return;
+          }
+
+          setMsg(galleryStatus, "사진을 업로드하는 중...");
+          const ext = (file.name.split(".").pop() || "jpg").toLowerCase().replace(/[^a-z0-9]/g, "");
+          const safeExt = ["jpg", "jpeg", "png", "webp"].includes(ext) ? ext : "jpg";
+          const storagePath = `field/${Date.now()}-${Math.random().toString(36).slice(2, 8)}.${safeExt}`;
+
+          const { error: uploadError } = await sb.storage.from(bucket).upload(storagePath, file, {
+            cacheControl: "3600",
+            upsert: false,
+          });
+
+          if (uploadError) {
+            setMsg(galleryStatus, `사진 업로드 실패: ${uploadError.message}`, true);
+            return;
+          }
+
+          const { data: pubData } = sb.storage.from(bucket).getPublicUrl(storagePath);
+          const imageUrl = pubData && pubData.publicUrl;
+
+          const { error: insertError } = await sb.from("gallery_items").insert([
+            {
+              title,
+              image_url: imageUrl,
+              storage_path: storagePath,
+              alt_text: `${title} 현장`,
+              link,
+              sort_order: 0,
+            },
+          ]);
+
+          if (insertError) {
+            await sb.storage.from(bucket).remove([storagePath]);
+            setMsg(galleryStatus, `저장 실패: ${insertError.message}`, true);
+          } else {
+            galleryForm.reset();
+            setMsg(galleryStatus, "교육 현장 사진이 업로드되었습니다! 메인 화면에 즉시 반영됩니다.");
+            await loadAdminLists();
+          }
+        });
+      }
+
+      syncAuthState();
+    }
   }
 
   // Family site dropdown (footer)
