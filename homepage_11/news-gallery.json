@@ -1,0 +1,50 @@
+{
+  "news": [
+    {
+      "title": "2026년 공공기관 생성형 AI 행정 실무 과정 개편 안내",
+      "date": "2026.03",
+      "link": "programs.html?category=ai"
+    },
+    {
+      "title": "고위직 별도 청렴·이해충돌방지 맞춤형 교안 지원",
+      "date": "2026.02",
+      "link": "programs.html?category=integrity"
+    },
+    {
+      "title": "공공기관 소액 수의계약 및 표준 행정 서류 원스톱 안내",
+      "date": "2026.01",
+      "link": "process.html"
+    },
+    {
+      "title": "최근 출강 및 위탁 교육 이력 안내 페이지 개편",
+      "date": "2026.01",
+      "link": "cases.html"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "생성형 AI 보고서 실습",
+      "image": "images/gallery-ai.jpg",
+      "alt": "생성형 AI 보고서 실습 현장",
+      "link": "cases.html"
+    },
+    {
+      "title": "고위직 청렴 사례 워크숍",
+      "image": "images/gallery-integrity.jpg",
+      "alt": "고위직 청렴 사례 워크숍 현장",
+      "link": "cases.html"
+    },
+    {
+      "title": "특이민원 응대 · 감정회복",
+      "image": "images/gallery-minwon.jpg",
+      "alt": "특이민원 응대 감정회복 과정 현장",
+      "link": "cases.html"
+    },
+    {
+      "title": "신규자 · 부서 소통 워크숍",
+      "image": "images/gallery-leadership.jpg",
+      "alt": "신규자 및 부서 소통 워크숍 현장",
+      "link": "cases.html"
+    }
+  ]
+}

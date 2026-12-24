@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>교육과정 | 밸류업컨설팅</title>
+  <meta name="description" content="AI·디지털 행정, 청렴·법정의무, 신규자·부서 워크숍, 민원·감정회복 등 공공기관 맞춤형 교육과정을 확인하세요.">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">본문 바로가기</a>
+
+  <header class="site-header solid-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="밸류업컨설팅 홈">
+        <img src="images/brand-logo.png" alt="밸류업컨설팅 - 개인과 조직의 가치를 높이는 교육" class="brand-logo-img">
+      </a>
+
+      <nav class="main-nav" aria-label="주 메뉴">
+        <ul class="nav-list" id="navList">
+          <li><a href="about.html">회사 소개</a></li>
+          <li><a href="programs.html" class="active" aria-current="page">교육과정</a></li>
+          <li><a href="cases.html">수행실적</a></li>
+          <li><a href="process.html">진행절차</a></li>
+          <li><a href="inquiry.html">교육 문의</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navList"
+        aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="index.html">홈</a>
+          <span>/</span>
+          <span>교육과정</span>
+        </nav>
+        <h1>교육과정</h1>
+        <p>기관의 연간 교육계획과 현안 과제에 맞춰 집합교육, 실시간 화상, 실습 워크숍 형태로 운영합니다.</p>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="filter-bar" role="tablist" aria-label="교육과정 분야 선택">
+          <button type="button" class="filter-btn active" data-category="all" role="tab"
+            aria-selected="true">전체</button>
+          <button type="button" class="filter-btn" data-category="ai" role="tab" aria-selected="false">AI·디지털 행정</button>
+          <button type="button" class="filter-btn" data-category="integrity" role="tab" aria-selected="false">청렴·법정의무</button>
+          <button type="button" class="filter-btn" data-category="workshop" role="tab" aria-selected="false">신규자·부서 워크숍</button>
+          <button type="button" class="filter-btn" data-category="healing" role="tab" aria-selected="false">민원·감정회복</button>
+        </div>
+
+        <!-- ★ [교육과정 카드 목록] 카드(<article>...</article>)를 복사해 과정을 추가할 수 있습니다 -->
+        <div class="program-grid" id="programGrid">
+          <!-- 01. AI·디지털 행정 -->
+          <article class="program-card" data-category="ai">
+            <div class="program-meta">
+              <span class="tag tag-blue">AI·디지털 행정</span>
+              <span class="duration">3시간 / 1일 실습</span>
+            </div>
+            <h3>생성형 AI 행정 실습 · 보고서 및 자료 자동화</h3>
+            <p>보안 지침을 준수하면서 정책 보고서 초안, 보도자료, 회의록 요약, 공문서 정리를 직접 실습합니다.</p>
+            <ul class="program-info">
+              <li><strong>대상:</strong> 행정·기획·정책 실무자</li>
+              <li><strong>방식:</strong> 컴퓨터 실습 워크숍</li>
+            </ul>
+            <button type="button" class="btn-link select-program-btn" data-program="AI·디지털 행정">이 과정으로 문의하기 →</button>
+          </article>
+
+          <article class="program-card" data-category="ai">
+            <div class="program-meta">
+              <span class="tag tag-blue">AI·디지털 행정</span>
+              <span class="duration">3시간 / 1일 실습</span>
+            </div>
+            <h3>공공 데이터 활용 · 디지털 업무 자동화 실무</h3>
+            <p>공공 데이터 정리·시각화와 반복 행정 업무 자동화 도구를 활용해 실무 효율을 높이는 과정입니다.</p>
+            <ul class="program-info">
+              <li><strong>대상:</strong> 전 직원 · 데이터/행정 실무자</li>
+              <li><strong>방식:</strong> PC 실습 · 사례 프로젝트</li>
+            </ul>
+            <button type="button" class="btn-link select-program-btn" data-program="공공 데이터 활용 및 업무 자동화">이 과정으로 문의하기 →</button>
+          </article>
+
+          <!-- 02. 청렴·법정의무 -->
+          <article class="program-card" data-category="integrity">
+            <div class="program-meta">
+              <span class="tag tag-navy">청렴·법정의무</span>
+              <span class="duration">2시간 / 반일</span>
+            </div>
+            <h3>청탁금지법 · 이해충돌방지법 사례 중심 청렴교육</h3>
+            <p>최근 공공기관 감사·적발 사례를 바탕으로 직무 수행 중 마주하는 딜레마와 예방 기준을 명쾌하게 정리합니다.</p>
+            <ul class="program-info">
+              <li><strong>대상:</strong> 전 직원 · 고위직 · 승진자</li>
+              <li><strong>방식:</strong> 대면 특강 / 실시간 화상</li>
+            </ul>
+            <button type="button" class="btn-link select-program-btn" data-program="청렴·법정의무">이 과정으로 문의하기 →</button>
+          </article>
+
+          <article class="program-card" data-category="integrity">
+            <div class="program-meta">
+              <span class="tag tag-navy">청렴·법정의무</span>
+              <span class="duration">2시간 / 반일</span>
+            </div>
+            <h3>4대 폭력 예방 · 갑질 근절 및 상호존중 조직문화</h3>
+            <p>고위직 별도 교육 기준을 충족하며, 실제 공공기관 사례 분석을 통해 건강한 조직문화 실천 방안을 도출합니다.</p>
+            <ul class="program-info">
+              <li><strong>대상:</strong> 전 직원 · 고위직 별도반</li>
+              <li><strong>방식:</strong> 대면 특강 / 실시간 화상</li>
+            </ul>
+            <button type="button" class="btn-link select-program-btn" data-program="4대 폭력 예방 및 갑질 근절">이 과정으로 문의하기 →</button>
+          </article>
+
+          <!-- 03. 신규자·부서 워크숍 -->
+          <article class="program-card" data-category="workshop">
+            <div class="program-meta">
+              <span class="tag tag-orange">신규자·부서 워크숍</span>
+              <span class="duration">1일 과정</span>
+            </div>
+            <h3>신규 임용자 과정 · 공직가치 및 비전 설계</h3>
+            <p>공직자로서의 기본 소양, 공직가치·비전 내재화, 공문서·보고서 작성 원칙을 체계적으로 익히는 입문 과정입니다.</p>
+            <ul class="program-info">
+              <li><strong>대상:</strong> 신규 임용자 · 저연차 직원</li>
+              <li><strong>방식:</strong> 집합교육 · 참여형 실습</li>
+            </ul>
+            <button type="button" class="btn-link select-program-btn" data-program="신규자·부서 워크숍">이 과정으로 문의하기 →</button>
+          </article>
+
+          <article class="program-card" data-category="workshop">
+            <div class="program-meta">
+              <span class="tag tag-orange">신규자·부서 워크숍</span>
+              <span class="duration">반일 / 1일 워크숍</span>
+            </div>
+            <h3>부서 팀빌딩 · 조직소통 및 협업 워크숍</h3>
+            <p>세대 간 인식 차이를 조율하고 심리적 안전감과 원활한 부서 협업을 이끌어내는 참여형 소통 워크숍입니다.</p>
+            <ul class="program-info">
+              <li><strong>대상:</strong> 부서 단위 · 팀장 및 실무자</li>
+              <li><strong>방식:</strong> 팀빌딩 활동 · 소통 워크숍</li>
+            </ul>
+            <button type="button" class="btn-link select-program-btn" data-program="부서 팀빌딩 및 조직소통 워크숍">이 과정으로 문의하기 →</button>
+          </article>
+
+          <!-- 04. 민원·감정회복 -->
+          <article class="program-card" data-category="healing">
+            <div class="program-meta">
+              <span class="tag tag-green">민원·감정회복</span>
+              <span class="duration">3시간 / 반일</span>
+            </div>
+            <h3>악성·특이 민원 단계별 응대 및 감정노동 보호</h3>
+            <p>갈등 상황에서의 단계별 응대 요령과 법적 보호 절차를 익혀 대민 실무자가 안전하게 대응하도록 훈련합니다.</p>
+            <ul class="program-info">
+              <li><strong>대상:</strong> 대민·민원·현장 상담 담당자</li>
+              <li><strong>방식:</strong> 사례 모의훈련 · 대응 실습</li>
+            </ul>
+            <button type="button" class="btn-link select-program-btn" data-program="민원·감정회복">이 과정으로 문의하기 →</button>
+          </article>
+
+          <article class="program-card" data-category="healing">
+            <div class="program-meta">
+              <span class="tag tag-green">민원·감정회복</span>
+              <span class="duration">3시간 / 반일</span>
+            </div>
+            <h3>공직자 번아웃 예방 · 마음 이완 힐링 프로그램</h3>
+            <p>지친 공직 현장의 심리적 소진을 덜어주는 호흡·이완 명상과 회복탄력성 힐링 워크숍을 운영합니다.</p>
+            <ul class="program-info">
+              <li><strong>대상:</strong> 민원·격무 부서 · 전 직원</li>
+              <li><strong>방식:</strong> 힐링 · 이완 회복 워크숍</li>
+            </ul>
+            <button type="button" class="btn-link select-program-btn" data-program="번아웃 예방 및 힐링 프로그램">이 과정으로 문의하기 →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-links">
+          <a href="inquiry.html">개인정보처리방침</a>
+          <span>|</span>
+          <a href="inquiry.html">이메일무단수집거부</a>
+        </div>
+        <p class="footer-meta">
+          밸류업컨설팅 | 대표자: 권은주 | 사업자등록번호: 106-17-15736 | 주소: 서울시 관악구 관악로 168 409-사3호<br>
+          대표전화: 010-2378-3633 | 전자우편: edu@valueup-consulting.kr | 저작권 © 2026 밸류업컨설팅. 모든 권리 보유.
+        </p>
+      </div>
+      <select class="family-select" id="familySiteSelect" aria-label="관련 사이트 바로가기">
+        <option value="">관련 사이트 바로가기</option>
+        <option value="https://www.acrc.go.kr">국민권익위원회</option>
+        <option value="https://www.mpm.go.kr">인사혁신처</option>
+        <option value="https://www.g2b.go.kr">나라장터</option>
+        <option value="https://www.mois.go.kr">행정안전부</option>
+      </select>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
