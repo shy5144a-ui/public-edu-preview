@@ -59,19 +59,16 @@ a {
   margin-inline: auto;
 }
 
-/* Header: Frosted Translucent Glass over Full-Screen Photo, Solid White on Scroll */
+/* Header: Transparent Overlay over Full-Screen Photo, Solid White on Scroll */
 .site-header {
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
   z-index: 200;
-  background: rgba(255, 255, 255, 0.78);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  color: var(--ink);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
-  transition: background 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+  background: linear-gradient(180deg, rgba(16, 24, 40, 0.72) 0%, rgba(16, 24, 40, 0) 100%);
+  color: var(--white);
+  transition: background 0.28s ease, box-shadow 0.28s ease, color 0.28s ease;
 }
 
 .site-header.scrolled,
@@ -97,6 +94,13 @@ a {
   align-items: center;
   gap: 12px;
   flex-shrink: 0;
+  transition: opacity 0.28s ease, visibility 0.28s ease;
+}
+
+.site-header:not(.scrolled):not(.solid-header) .brand {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
 }
 
 .brand-logo-img {
@@ -159,7 +163,6 @@ a {
 
 .nav-list a:hover,
 .nav-list a.active {
-  color: var(--accent);
   border-bottom-color: var(--accent);
 }
 
