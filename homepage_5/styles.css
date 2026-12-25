@@ -100,15 +100,11 @@ a {
   width: auto;
   display: block;
   object-fit: contain;
-  transition: background 0.28s ease, padding 0.28s ease, box-shadow 0.28s ease;
+  transition: filter 0.28s ease;
 }
 
 .site-header:not(.scrolled):not(.solid-header) .brand-logo-img {
-  height: 52px;
-  padding: 6px 14px;
-  background: rgba(255, 255, 255, 0.94);
-  border-radius: 8px;
-  box-shadow: 0 2px 12px rgba(16, 24, 40, 0.22);
+  filter: brightness(0) invert(1) drop-shadow(0 2px 6px rgba(16, 24, 40, 0.28));
 }
 
 .brand-emblem {
@@ -1271,11 +1267,6 @@ a {
   .brand-logo-img {
     height: 36px;
     max-width: 220px;
-  }
-
-  .site-header:not(.scrolled):not(.solid-header) .brand-logo-img {
-    height: 42px;
-    padding: 5px 10px;
   }
 
   .menu-toggle {
