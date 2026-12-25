@@ -59,22 +59,26 @@ a {
   margin-inline: auto;
 }
 
-/* Header: Transparent Overlay over Full-Screen Photo, Solid White on Scroll */
+/* Header: Frosted Translucent Glass over Full-Screen Photo, Solid White on Scroll */
 .site-header {
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
   z-index: 200;
-  background: linear-gradient(180deg, rgba(16, 24, 40, 0.72) 0%, rgba(16, 24, 40, 0) 100%);
-  color: var(--white);
-  transition: background 0.28s ease, box-shadow 0.28s ease, color 0.28s ease;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  color: var(--ink);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+  transition: background 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
 }
 
 .site-header.scrolled,
 .site-header.solid-header {
   background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   color: var(--ink);
   box-shadow: 0 2px 18px rgba(16, 24, 40, 0.08);
   border-bottom: 1px solid var(--border);
@@ -100,11 +104,6 @@ a {
   width: auto;
   display: block;
   object-fit: contain;
-  transition: filter 0.28s ease;
-}
-
-.site-header:not(.scrolled):not(.solid-header) .brand-logo-img {
-  filter: brightness(0) invert(1) drop-shadow(0 2px 6px rgba(16, 24, 40, 0.28));
 }
 
 .brand-emblem {
@@ -160,6 +159,7 @@ a {
 
 .nav-list a:hover,
 .nav-list a.active {
+  color: var(--accent);
   border-bottom-color: var(--accent);
 }
 
