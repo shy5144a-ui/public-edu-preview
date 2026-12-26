@@ -810,11 +810,11 @@ h2.banner-title {
 }
 
 .framework-title {
-  font-size: clamp(2rem, 3.6vw, 2.85rem);
-  font-weight: 900;
-  letter-spacing: -0.03em;
+  font-size: clamp(1.6rem, 2.6vw, 2.15rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
   color: var(--white);
-  line-height: 1.1;
+  line-height: 1.15;
 }
 
 .framework-sub {
