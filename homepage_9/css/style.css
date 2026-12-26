@@ -303,6 +303,13 @@ select {
   margin-bottom: 16px;
 }
 
+h2.banner-title {
+  font-size: clamp(1.45rem, 2.3vw, 1.95rem);
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 10px;
+}
+
 .banner-desc {
   margin-inline: auto;
   max-width: 560px;
