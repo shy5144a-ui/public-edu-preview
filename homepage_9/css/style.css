@@ -119,6 +119,7 @@ select {
   display: flex;
   align-items: center;
   gap: 28px;
+  margin-right: 48px;
 }
 
 .nav-link {
