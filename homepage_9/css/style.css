@@ -87,6 +87,10 @@ select {
   border-bottom: 1px solid var(--line);
 }
 
+.site-header .container {
+  width: min(100% - 48px, 1460px);
+}
+
 .header-inner {
   height: 100%;
   display: flex;
