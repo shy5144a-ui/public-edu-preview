@@ -19,17 +19,26 @@ document.addEventListener('DOMContentLoaded', () => {
   // Contact form handling (contact.html)
   const inquiryForm = document.getElementById('inquiryForm');
   if (inquiryForm) {
-    const phoneInput = document.getElementById('phone');
-    if (phoneInput) {
-      phoneInput.addEventListener('input', (e) => {
-        const digits = e.target.value.replace(/\D/g, '').slice(0, 11);
-        if (digits.length < 4) {
-          e.target.value = digits;
-        } else if (digits.length < 8) {
-          e.target.value = `${digits.slice(0, 3)}-${digits.slice(3)}`;
-        } else {
-          e.target.value = `${digits.slice(0, 3)}-${digits.slice(3, 7)}-${digits.slice(7)}`;
+    // 3-segment numeric phone inputs with auto-advance
+    const p1 = document.getElementById('phone1');
+    const p2 = document.getElementById('phone2');
+    const p3 = document.getElementById('phone3');
+    [p1, p2, p3].forEach((input, idx, arr) => {
+      if (!input) return;
+      input.addEventListener('input', () => {
+        input.value = input.value.replace(/\D/g, '');
+        if (input.value.length >= Number(input.maxLength) && arr[idx + 1]) {
+          arr[idx + 1].focus();
         }
+      });
+    });
+
+    // Auto-check "기타" when typing into direct input
+    const otherCheck = document.getElementById('inquiryOtherCheck');
+    const otherText = document.getElementById('inquiryOtherText');
+    if (otherCheck && otherText) {
+      otherText.addEventListener('input', () => {
+        if (otherText.value.trim()) otherCheck.checked = true;
       });
     }
 
@@ -43,7 +52,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const company = document.getElementById('company').value.trim();
       const manager = document.getElementById('manager').value.trim();
-      const phone = document.getElementById('phone').value.trim();
+      const phoneVal = p1 && p2 && p3
+        ? (p1.value.trim() && p2.value.trim() && p3.value.trim())
+        : (document.getElementById('phone')?.value.trim() || '');
       const email = document.getElementById('email').value.trim();
       const message = document.getElementById('message').value.trim();
       const privacy = document.getElementById('privacyAgree').checked;
@@ -51,7 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
         inquiryForm.querySelectorAll('input[name="inquiryType"]:checked')
       );
 
-      if (!company || !manager || !phone || !email || !message) {
+      if (!company || !manager || !phoneVal || !email || !message) {
         formError.textContent = '필수 입력 항목(*)을 모두 작성해 주세요.';
         formError.classList.add('show');
         return;
