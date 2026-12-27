@@ -543,6 +543,67 @@ h2.banner-title {
   font-weight: 800;
 }
 
+/* PDF Solution 2x2 Grid & Program Card Details */
+.solution-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.solution-closing {
+  margin-top: 38px;
+  text-align: center;
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: var(--gold-bright);
+  letter-spacing: -0.015em;
+}
+
+.program-en {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 6px;
+}
+
+.program-tagline {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.94);
+  margin-bottom: 12px;
+}
+
+.program-desc {
+  font-size: 0.88rem;
+  color: var(--text-soft);
+  line-height: 1.68;
+  margin-bottom: 18px;
+}
+
+.program-keywords {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--gold);
+  line-height: 1.6;
+}
+
+.program-card {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 760px) {
+  .solution-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* ==========================================================================
    Bottom CTA — Crisp White Floating Card on Royal Blue
    ========================================================================== */
