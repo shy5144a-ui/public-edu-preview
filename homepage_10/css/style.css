@@ -275,41 +275,45 @@ select {
   font-size: clamp(2.35rem, 4.8vw, 3.6rem);
   font-weight: 800;
   color: var(--white);
-  line-height: 1.22;
+  line-height: 1.24;
   letter-spacing: -0.035em;
-  margin-bottom: 22px;
+  margin-bottom: 36px;
 }
 
 .hero-desc {
   font-size: 1.08rem;
   color: var(--text-soft);
-  margin: 0 auto 28px;
+  margin: 0 auto 48px;
   max-width: 680px;
-  line-height: 1.78;
+  line-height: 1.82;
 }
 
 .hero-story {
   font-size: 0.98rem;
   color: var(--text-soft);
-  margin: 0 auto 24px;
+  margin: 0 auto 44px;
   max-width: 760px;
-  line-height: 1.78;
+  line-height: 1.95;
 }
 
 .hero-story strong {
+  display: block;
   color: var(--white);
+  font-size: 1.04rem;
   font-weight: 800;
+  margin-bottom: 14px;
 }
 
 .hero-partner-line {
-  font-size: 0.98rem;
+  font-size: 1rem;
   color: var(--text-soft);
   margin: 0 auto;
   max-width: 680px;
+  line-height: 1.8;
 }
 
 .hero-tagline-box {
-  margin-top: 72px;
+  margin-top: 76px;
   padding-top: 16px;
 }
 
@@ -318,7 +322,7 @@ select {
   font-weight: 800;
   color: var(--gold-bright);
   letter-spacing: 0.02em;
-  margin-bottom: 8px;
+  margin-bottom: 14px;
 }
 
 .hero-tagline-ko {
@@ -329,7 +333,7 @@ select {
 }
 
 .home-cta-wrap {
-  margin-top: 56px;
+  margin-top: 68px;
   text-align: center;
 }
 
