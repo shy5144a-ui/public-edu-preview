@@ -429,18 +429,18 @@ h2.banner-title {
 .pillar-card {
   position: relative;
   overflow: hidden;
-  background: transparent;
+  background: rgba(255, 255, 255, 0.045);
   border: none;
   border-radius: 16px;
   padding: 36px 30px;
   box-shadow: none;
-  transition: transform 0.2s ease;
+  transition: transform 0.2s ease, background 0.2s ease;
 }
 
 .pillar-card:hover {
   transform: translateY(-2px);
   border: none;
-  background: transparent;
+  background: rgba(255, 255, 255, 0.075);
   box-shadow: none;
 }
 
@@ -475,18 +475,18 @@ h2.banner-title {
 
 .process-step {
   position: relative;
-  background: transparent;
+  background: rgba(255, 255, 255, 0.045);
   border: none;
   border-radius: 16px;
   padding: 30px 24px;
   box-shadow: none;
-  transition: transform 0.2s ease;
+  transition: transform 0.2s ease, background 0.2s ease;
 }
 
 .process-step:hover {
   transform: translateY(-2px);
   border: none;
-  background: transparent;
+  background: rgba(255, 255, 255, 0.075);
   box-shadow: none;
 }
 
@@ -542,18 +542,18 @@ h2.banner-title {
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  background: transparent;
+  background: rgba(255, 255, 255, 0.045);
   border: none;
   border-radius: 16px;
   padding: 34px 28px;
   box-shadow: none;
-  transition: transform 0.2s ease;
+  transition: transform 0.2s ease, background 0.2s ease;
 }
 
 .program-card:hover {
   transform: translateY(-2px);
   border: none;
-  background: transparent;
+  background: rgba(255, 255, 255, 0.075);
   box-shadow: none;
 }
 
@@ -734,7 +734,7 @@ h2.banner-title {
   margin-top: 28px;
   padding: 20px 28px;
   border-radius: 999px;
-  background: transparent;
+  background: rgba(255, 255, 255, 0.045);
   border: none;
   box-shadow: none;
   text-align: center;
