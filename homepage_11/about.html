@@ -1,106 +1,174 @@
 <!DOCTYPE html>
 <html lang="ko">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>회사 소개 | 밸류업컨설팅</title>
-  <meta name="description" content="개인과 조직의 가치를 높이는 공공기관 전문 교육·컨설팅 파트너 밸류업컨설팅의 비전과 핵심 강점을 소개합니다.">
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>회사소개 | 밸류업컨설팅</title>
+  <meta name="description" content="사람과 조직의 성장을 함께 설계하는 HRD 전문 파트너, 밸류업컨설팅의 핵심 가치와 4단계 운영 프로세스를 소개합니다." />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
+
 <body>
-  <a class="skip-link" href="#main-content">본문 바로가기</a>
-
-  <header class="site-header solid-header">
+  <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="brand" aria-label="밸류업컨설팅 홈">
-        <img src="images/brand-logo.png" alt="밸류업컨설팅 - 개인과 조직의 가치를 높이는 교육" class="brand-logo-img">
+      <a href="index.html" class="brand-logo" aria-label="밸류업컨설팅 홈">
+        <img src="images/brand-logo-dark.png" alt="VU 밸류업컨설팅" />
       </a>
-
       <nav class="main-nav" aria-label="주 메뉴">
-        <ul class="nav-list" id="navList">
-          <li><a href="about.html" class="active" aria-current="page">회사 소개</a></li>
-          <li><a href="programs.html">교육과정</a></li>
-          <li><a href="cases.html">수행실적</a></li>
-          <li><a href="process.html">진행절차</a></li>
-          <li><a href="inquiry.html">교육 문의</a></li>
-        </ul>
+        <a href="index.html" class="nav-link">HOME</a>
+        <a href="about.html" class="nav-link active">회사소개</a>
+        <a href="programs.html" class="nav-link">프로그램</a>
+        <a href="contact.html" class="nav-link">교육문의</a>
       </nav>
-
-      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navList" aria-label="메뉴 열기">
-        <span></span><span></span><span></span>
+      <button id="menuToggle" class="menu-toggle" aria-label="메뉴 열기" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
       </button>
     </div>
   </header>
 
-  <main id="main-content">
-    <section class="page-hero">
+  <nav id="mobileNav" class="mobile-nav" aria-label="모바일 메뉴">
+    <a href="index.html">HOME</a>
+    <a href="about.html" class="active">회사소개</a>
+    <a href="programs.html">프로그램</a>
+    <a href="contact.html">교육문의</a>
+  </nav>
+
+  <main>
+    <!-- 1. 상단 소개 영역 -->
+    <section class="page-banner">
       <div class="container">
-        <nav class="breadcrumb" aria-label="현재 위치">
-          <a href="index.html">홈</a>
-          <span>/</span>
-          <span>회사 소개</span>
-        </nav>
-        <h1>개인과 조직의 가치를 높이는 공공 교육 파트너</h1>
-        <p>밸류업컨설팅은 공공기관의 조직문화와 행정 실무를 깊이 이해하고, 실질적인 변화를 만드는 맞춤형 교육과 컨설팅을 제공합니다.</p>
+        <span class="banner-label">ABOUT VALUE UP</span>
+        <h1 class="banner-title">사람과 조직의 성장을 함께 설계하는<br />HRD 전문 파트너</h1>
+        <p class="banner-desc">
+          밸류업컨설팅은 조직의 특성과 현장의 요구를 이해하고,<br />
+          교육을 통해 실질적인 변화와 지속 가능한 성장을 지원합니다.
+        </p>
       </div>
     </section>
 
+    <!-- 2. 핵심 가치 영역 -->
+    <section class="section section-subtle">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">밸류업컨설팅이 지키는 원칙</h2>
+          <p class="section-subtitle">모든 프로젝트는 다음 세 가지 핵심 가치를 바탕으로 기획하고 운영합니다.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </span>
+            <h3>전문성 <span class="card-en-inline">| Expertise</span></h3>
+            <p>HRD 방법론과 현장 경험을 바탕으로 체계적인 교육을 설계합니다.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <circle cx="12" cy="12" r="5"></circle>
+                <circle cx="12" cy="12" r="1.5"></circle>
+              </svg>
+            </span>
+            <h3>실용성 <span class="card-en-inline">| Practicality</span></h3>
+            <p>교육 이후 현업에 적용할 수 있는 실질적인 역량을 개발합니다.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </span>
+            <h3>파트너십 <span class="card-en-inline">| Partnership</span></h3>
+            <p>고객과 함께 고민하며 조직의 지속적인 성장을 지원합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 4단계 운영 프로세스 -->
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">핵심 강점</span>
-          <h2>공공기관 교육 담당자가 밸류업컨설팅을 선택하는 이유</h2>
-          <p>단순 강의 위탁을 넘어, 공공 행정 절차와 기관 평가 지표까지 고려한 체계적인 교육을 지원합니다.</p>
+          <h2 class="section-title">체계적인 4단계 운영 프로세스</h2>
+          <p class="section-subtitle">교육 문의부터 결과 공유까지 전 과정을 체계적으로 운영합니다.</p>
         </div>
 
-        <div class="cards-3">
-          <article class="card">
-            <span class="card-num">강점 01</span>
-            <h3>공공행정 맥락 기반 맞춤 설계</h3>
-            <p>중앙부처·지자체·공공기관의 현안과 대상(신규임용·실무자·부서 단위)에 맞춘 사례 중심 커리큘럼을 사전 진단을 통해 구성합니다.</p>
+        <div class="process-grid">
+          <article class="process-step">
+            <div class="process-step-num">STEP 01</div>
+            <h3>사전 진단 및 협의</h3>
+            <p>교육 목적, 대상자 특성, 현장 이슈를 파악합니다.</p>
           </article>
+          <article class="process-step">
+            <div class="process-step-num">STEP 02</div>
+            <h3>맞춤형 교육 설계</h3>
+            <p>조직의 요구에 맞는 교육과정, 강사진, 운영 방식을 설계합니다.</p>
+          </article>
+          <article class="process-step">
+            <div class="process-step-num">STEP 03</div>
+            <h3>교육 실행 및 운영</h3>
+            <p>현장 중심의 교육과 참여형 프로그램을 운영합니다.</p>
+          </article>
+          <article class="process-step">
+            <div class="process-step-num">STEP 04</div>
+            <h3>결과 분석 및 사후관리</h3>
+            <p>교육 만족도와 성과를 분석하고 향후 개선 방향을 제안합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-          <article class="card">
-            <span class="card-num">강점 02</span>
-            <h3>행정 실무 친화적 원스톱 지원</h3>
-            <p>강사 서류, 출결·수료 관리, 사후 만족도 통계 결과보고서까지 공공기관 담당자의 행정 부담을 최소화하는 표준 문서를 제공합니다.</p>
-          </article>
-
-          <article class="card">
-            <span class="card-num">강점 03</span>
-            <h3>검증된 분야별 전문 강사진</h3>
-            <p>전·현직 공공 실무 전문가, 청렴 전문강사, 공공 인공지능 활용 전문가가 현장감 있는 강의를 진행하며, 피드백 반영과 차년도 연계까지 함께 지원합니다.</p>
-          </article>
+    <!-- 4. 하단 문의 영역 -->
+    <section class="section section-subtle about-cta-section">
+      <div class="container">
+        <div class="about-cta-box">
+          <p class="about-cta-copy">조직의 특성과 목표에 맞는 교육을 함께 설계합니다.</p>
+          <a href="contact.html" class="btn btn-primary">맞춤형 교육 문의하기</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <div class="footer-links">
-          <a href="inquiry.html">개인정보처리방침</a>
-          <span>|</span>
-          <a href="inquiry.html">이메일무단수집거부</a>
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-brand">밸류업컨설팅 (ValueUp Consulting)</p>
+          <p class="footer-meta">
+            상호명: 밸류업컨설팅 &nbsp;|&nbsp; 이메일: contact@valueupconsulting.co.kr<br />
+            기업교육 · 조직문화 컨설팅 · 리더십 · 생성형 AI 맞춤 교육
+          </p>
         </div>
-        <p class="footer-meta">
-          밸류업컨설팅 | 대표자: 권은주 | 사업자등록번호: 106-17-15736 | 주소: 서울시 관악구 관악로 168 409-사3호<br>
-          대표전화: 010-2378-3633 | 전자우편: edu@valueup-consulting.kr | 저작권 © 2026 밸류업컨설팅. 모든 권리 보유.
-        </p>
+        <div class="footer-links">
+          <a href="index.html">HOME</a>
+          <a href="about.html">회사소개</a>
+          <a href="programs.html">프로그램</a>
+          <a href="contact.html">교육문의</a>
+        </div>
       </div>
-      <select class="family-select" id="familySiteSelect" aria-label="관련 사이트 바로가기">
-        <option value="">관련 사이트 바로가기</option>
-        <option value="https://www.acrc.go.kr">국민권익위원회</option>
-        <option value="https://www.mpm.go.kr">인사혁신처</option>
-        <option value="https://www.g2b.go.kr">나라장터</option>
-        <option value="https://www.mois.go.kr">행정안전부</option>
-      </select>
+      <p class="footer-copy">© 2026 ValueUp Consulting. All rights reserved.</p>
     </div>
   </footer>
 
-  <script src="app.js"></script>
+  <script src="js/main.js"></script>
 </body>
+
 </html>

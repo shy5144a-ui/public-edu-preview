@@ -1,31 +1,4 @@
-# Virtual environments
-.venv/
-venv/
-env/
-ENV/
-
-# Python cache & artifacts
-__pycache__/
-*.py[cod]
-*$py.class
-*.egg-info/
-.pytest_cache/
-
-# Environment variables & secrets
-.env
-.env.local
-.env.*.local
-
-# OS generated files
+# Unused large media & OS files
+images/hero-sky.mp4
 .DS_Store
 Thumbs.db
-desktop.ini
-
-# Editor & IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
