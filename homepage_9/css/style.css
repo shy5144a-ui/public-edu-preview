@@ -572,6 +572,7 @@ h2.banner-title {
 .program-keywords-box {
   margin-top: auto;
   padding-top: 16px;
+  min-height: 66px;
   border-top: 1px solid rgba(216, 190, 139, 0.45);
 }
 
