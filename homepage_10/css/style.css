@@ -109,7 +109,9 @@ select {
 }
 
 .site-header .container {
-  width: min(100% - 48px, 1460px);
+  width: 100%;
+  max-width: none;
+  padding-inline: 32px;
 }
 
 .header-inner {
@@ -124,13 +126,14 @@ select {
   order: 1;
   display: inline-flex;
   align-items: center;
+  justify-content: flex-start;
   background: transparent;
   padding: 0;
   flex-shrink: 0;
 }
 
 .brand-logo img {
-  height: 24px;
+  height: 20px;
   width: auto;
   display: block;
 }
@@ -140,7 +143,7 @@ select {
   display: flex;
   align-items: center;
   gap: 28px;
-  margin-right: 48px;
+  margin-right: 0;
 }
 
 .nav-link {
