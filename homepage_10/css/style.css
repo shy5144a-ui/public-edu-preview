@@ -429,33 +429,19 @@ h2.banner-title {
 .pillar-card {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.055) 0%, rgba(255, 255, 255, 0.02) 100%);
-  border: 1px solid var(--line);
+  background: transparent;
+  border: none;
   border-radius: 16px;
   padding: 36px 30px;
-  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
-}
-
-.pillar-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: linear-gradient(90deg, rgba(216, 190, 139, 0.55), rgba(216, 190, 139, 0.08));
-  opacity: 0.65;
-  transition: opacity 0.22s ease;
+  box-shadow: none;
+  transition: transform 0.2s ease;
 }
 
 .pillar-card:hover {
-  transform: translateY(-3px);
-  border-color: rgba(216, 190, 139, 0.48);
-  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.32);
-}
-
-.pillar-card:hover::before {
-  opacity: 1;
+  transform: translateY(-2px);
+  border: none;
+  background: transparent;
+  box-shadow: none;
 }
 
 .pillar-num {
@@ -489,17 +475,19 @@ h2.banner-title {
 
 .process-step {
   position: relative;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.055) 0%, rgba(255, 255, 255, 0.02) 100%);
-  border: 1px solid var(--line);
+  background: transparent;
+  border: none;
   border-radius: 16px;
   padding: 30px 24px;
-  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+  box-shadow: none;
+  transition: transform 0.2s ease;
 }
 
 .process-step:hover {
-  transform: translateY(-3px);
-  border-color: rgba(216, 190, 139, 0.48);
-  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.3);
+  transform: translateY(-2px);
+  border: none;
+  background: transparent;
+  box-shadow: none;
 }
 
 .process-step-num {
@@ -554,33 +542,19 @@ h2.banner-title {
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.055) 0%, rgba(255, 255, 255, 0.02) 100%);
-  border: 1px solid var(--line);
+  background: transparent;
+  border: none;
   border-radius: 16px;
   padding: 34px 28px;
-  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
-}
-
-.program-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: linear-gradient(90deg, rgba(216, 190, 139, 0.55), rgba(216, 190, 139, 0.08));
-  opacity: 0.65;
-  transition: opacity 0.22s ease;
+  box-shadow: none;
+  transition: transform 0.2s ease;
 }
 
 .program-card:hover {
-  transform: translateY(-3px);
-  border-color: rgba(216, 190, 139, 0.52);
-  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.32);
-}
-
-.program-card:hover::before {
-  opacity: 1;
+  transform: translateY(-2px);
+  border: none;
+  background: transparent;
+  box-shadow: none;
 }
 
 .program-card h3 {
@@ -760,9 +734,9 @@ h2.banner-title {
   margin-top: 28px;
   padding: 20px 28px;
   border-radius: 999px;
-  background: linear-gradient(135deg, #060d1c 0%, #0c172d 100%);
-  border: 1px solid rgba(216, 190, 139, 0.28);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  background: transparent;
+  border: none;
+  box-shadow: none;
   text-align: center;
   font-size: 1.04rem;
   font-weight: 700;

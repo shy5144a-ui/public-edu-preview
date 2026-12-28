@@ -392,23 +392,22 @@ select:focus-visible,
 .field-card {
   display: flex;
   flex-direction: column;
-  background: linear-gradient(180deg, rgba(24, 31, 50, 0.78) 0%, rgba(15, 20, 34, 0.92) 100%);
+  background: rgba(255, 255, 255, 0.045);
   border: 1px solid transparent;
   border-radius: var(--card-radius);
   padding: var(--card-pad);
   text-align: left;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 10px 28px rgba(0, 0, 0, 0.28);
+  box-shadow: none;
   transition:
     transform var(--transition),
-    background var(--transition),
-    box-shadow var(--transition);
+    background var(--transition);
 }
 
 .field-card:hover {
-  transform: translateY(-3px);
+  transform: translateY(-2px);
   border-color: transparent;
-  background: linear-gradient(180deg, rgba(30, 39, 63, 0.88) 0%, rgba(18, 24, 40, 0.96) 100%);
-  box-shadow: inset 0 1px 0 rgba(216, 197, 151, 0.14), 0 18px 38px rgba(0, 0, 0, 0.42);
+  background: rgba(255, 255, 255, 0.075);
+  box-shadow: none;
 }
 
 .field-icon {
@@ -571,25 +570,24 @@ h2.banner-title {
 .pillar-card,
 .process-step,
 .program-card {
-  background: linear-gradient(180deg, rgba(24, 31, 50, 0.78) 0%, rgba(15, 20, 34, 0.92) 100%);
+  background: rgba(255, 255, 255, 0.045);
   border: 1px solid transparent;
   border-radius: var(--card-radius);
   padding: var(--card-pad);
   text-align: left;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 10px 28px rgba(0, 0, 0, 0.28);
+  box-shadow: none;
   transition:
     transform var(--transition),
-    background var(--transition),
-    box-shadow var(--transition);
+    background var(--transition);
 }
 
 .pillar-card:hover,
 .process-step:hover,
 .program-card:hover {
-  transform: translateY(-3px);
+  transform: translateY(-2px);
   border-color: transparent;
-  background: linear-gradient(180deg, rgba(30, 39, 63, 0.88) 0%, rgba(18, 24, 40, 0.96) 100%);
-  box-shadow: inset 0 1px 0 rgba(216, 197, 151, 0.14), 0 18px 38px rgba(0, 0, 0, 0.42);
+  background: rgba(255, 255, 255, 0.075);
+  box-shadow: none;
 }
 
 .card-icon {
@@ -905,7 +903,7 @@ h2.banner-title {
   margin-top: 44px;
   padding: 22px 32px;
   border-radius: 999px;
-  background: var(--bg-sub);
+  background: rgba(255, 255, 255, 0.045);
   border: none;
   text-align: center;
   font-size: clamp(1.125rem, 1.8vw, 1.35rem);
