@@ -330,8 +330,8 @@ select:focus-visible,
 .home-hero.has-bg-video {
   position: relative;
   overflow: hidden;
-  min-height: 760px;
-  padding: 132px 0 156px;
+  min-height: 500px;
+  padding: 76px 0 68px;
   display: flex;
   align-items: center;
 }
