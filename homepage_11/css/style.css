@@ -140,7 +140,9 @@ select:focus-visible,
 }
 
 .site-header .container {
-  width: min(100% - 48px, 1460px);
+  width: 100%;
+  max-width: none;
+  padding-inline: 32px;
 }
 
 .header-inner {
@@ -155,9 +157,20 @@ select:focus-visible,
   order: 1;
   display: inline-flex;
   align-items: center;
+  justify-content: flex-start;
   background: transparent;
   padding: 0;
   flex-shrink: 0;
+}
+
+.brand-wordmark {
+  font-size: 1.125rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--text-title);
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .brand-logo img {
@@ -171,7 +184,7 @@ select:focus-visible,
   display: flex;
   align-items: center;
   gap: 28px;
-  margin-right: 48px;
+  margin-right: 0;
 }
 
 .nav-link {
