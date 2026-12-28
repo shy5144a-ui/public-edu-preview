@@ -543,6 +543,42 @@ h2.banner-title {
   font-weight: 800;
 }
 
+.program-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.program-en-inline {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--gold);
+  margin-left: 2px;
+}
+
+.program-tagline {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.94);
+  margin-bottom: 10px;
+}
+
+.program-desc {
+  font-size: 0.88rem;
+  color: var(--text-soft);
+  line-height: 1.68;
+  margin-bottom: 18px;
+}
+
+.program-keywords {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--gold);
+  line-height: 1.65;
+}
+
 /* ==========================================================================
    Bottom CTA — Crisp White Floating Card on Royal Blue
    ========================================================================== */
