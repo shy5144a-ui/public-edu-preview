@@ -82,7 +82,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
 
-  initCosmicParticles();
+  if (!document.getElementById('inquiryForm')) {
+    initCosmicParticles();
+  }
 
   // Mobile menu toggle
   const menuToggle = document.getElementById('menuToggle');
