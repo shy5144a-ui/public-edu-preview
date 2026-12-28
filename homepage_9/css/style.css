@@ -569,13 +569,25 @@ h2.banner-title {
   margin-bottom: 18px;
 }
 
-.program-keywords {
+.program-keywords-box {
   margin-top: auto;
-  padding-top: 14px;
-  border-top: 1px solid var(--line);
-  font-size: 0.84rem;
+  padding-top: 16px;
+  border-top: 1px solid rgba(216, 190, 139, 0.45);
+}
+
+.program-keywords-label {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.62);
+  margin-bottom: 6px;
+  letter-spacing: 0.02em;
+}
+
+.program-keywords {
+  font-size: 0.85rem;
   font-weight: 600;
-  color: var(--gold);
+  color: var(--gold-bright);
   line-height: 1.65;
 }
 
