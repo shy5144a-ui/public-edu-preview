@@ -1421,7 +1421,7 @@ h2.banner-title {
 }
 
 .page-programs .growth-chart-footer {
-  max-width: 1120px;
+  max-width: 980px;
   margin: 26px auto 0;
   padding-top: 22px;
   border-top: 1px solid rgba(216, 190, 139, 0.24);
@@ -1444,7 +1444,7 @@ h2.banner-title {
 /* Premium Ascending Growth Curve Infographic (programs.html) */
 .page-programs .growth-curve-stage {
   width: 100%;
-  max-width: 1120px;
+  max-width: 980px;
   margin: 0 auto;
 }
 
@@ -1496,7 +1496,7 @@ h2.banner-title {
   text-align: center;
   background: transparent;
   border: none;
-  padding: 0 18px;
+  padding: 0 16px;
 }
 
 .page-programs .growth-stage-icon {
