@@ -715,15 +715,19 @@ h2.banner-title {
 }
 
 /* Circular 4-Step Process Infographic (about.html) */
+.process-container {
+  width: min(100% - 48px, 1260px);
+}
+
 .process-infographic {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 310px minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) 430px minmax(0, 1fr);
   grid-template-rows: auto auto;
-  row-gap: 64px;
-  column-gap: 44px;
+  row-gap: 88px;
+  column-gap: 56px;
   align-items: center;
-  max-width: 1020px;
-  margin: 12px auto 0;
+  max-width: 1220px;
+  margin: 16px auto 0;
 }
 
 .process-ring-wrap {
@@ -735,10 +739,10 @@ h2.banner-title {
 }
 
 .process-ring-svg {
-  width: 310px;
+  width: 430px;
   max-width: 100%;
   height: auto;
-  filter: drop-shadow(0 18px 36px rgba(0, 0, 0, 0.38));
+  filter: none;
 }
 
 .process-node {
@@ -752,7 +756,7 @@ h2.banner-title {
   align-items: flex-end;
   text-align: right;
   align-self: end;
-  padding-bottom: 6px;
+  padding-bottom: 12px;
 }
 
 .process-node-bl {
@@ -761,7 +765,7 @@ h2.banner-title {
   align-items: flex-end;
   text-align: right;
   align-self: start;
-  padding-top: 6px;
+  padding-top: 12px;
 }
 
 .process-node-tr {
@@ -770,7 +774,7 @@ h2.banner-title {
   align-items: flex-start;
   text-align: left;
   align-self: end;
-  padding-bottom: 6px;
+  padding-bottom: 12px;
 }
 
 .process-node-br {
@@ -779,17 +783,17 @@ h2.banner-title {
   align-items: flex-start;
   text-align: left;
   align-self: start;
-  padding-top: 6px;
+  padding-top: 12px;
 }
 
 .process-pill {
   display: inline-block;
-  font-size: 0.74rem;
+  font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.1em;
-  padding: 5px 16px;
+  padding: 6px 18px;
   border-radius: 999px;
-  margin-bottom: 12px;
+  margin-bottom: 14px;
 }
 
 .pill-step-1 {
@@ -813,18 +817,19 @@ h2.banner-title {
 }
 
 .process-node h3 {
-  font-size: 1.15rem;
+  font-size: 1.28rem;
   font-weight: 800;
   color: var(--white);
-  margin-bottom: 8px;
-  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+  letter-spacing: -0.025em;
+  line-height: 1.32;
 }
 
 .process-node p {
-  font-size: 0.91rem;
-  color: var(--text-soft);
-  line-height: 1.75;
-  max-width: 280px;
+  font-size: 0.98rem;
+  color: rgba(236, 240, 248, 0.88);
+  line-height: 1.82;
+  max-width: 340px;
 }
 
 /* Programs Grid (programs.html) */
@@ -1709,22 +1714,24 @@ h2.banner-title {
   }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1020px) {
   .process-infographic {
     grid-template-columns: 1fr;
     grid-template-rows: auto;
-    gap: 28px;
+    gap: 0;
+    max-width: 640px;
   }
 
   .process-ring-wrap {
     grid-column: 1;
     grid-row: auto;
     order: 0;
-    margin-bottom: 12px;
+    margin-bottom: 36px;
   }
 
   .process-ring-svg {
-    max-width: 260px;
+    width: 320px;
+    max-width: 100%;
   }
 
   .process-node {
@@ -1732,9 +1739,14 @@ h2.banner-title {
     grid-row: auto;
     align-items: flex-start;
     text-align: left;
-    padding: 22px 24px;
-    border-radius: 14px;
-    background: rgba(255, 255, 255, 0.08);
+    padding: 26px 0;
+    border-radius: 0;
+    background: transparent;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .process-node-tl {
+    border-bottom: none;
   }
 
   .process-node p {
@@ -1745,7 +1757,9 @@ h2.banner-title {
   .process-node-br { order: 2; }
   .process-node-bl { order: 3; }
   .process-node-tl { order: 4; }
+}
 
+@media (max-width: 900px) {
   .road-stage {
     aspect-ratio: auto;
   }
