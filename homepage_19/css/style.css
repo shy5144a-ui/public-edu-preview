@@ -1433,6 +1433,35 @@ h2.banner-title {
   margin: 0 auto;
 }
 
+.page-programs .growth-curve-visual {
+  position: relative;
+}
+
+.page-programs .framework-overlay-header {
+  position: absolute;
+  top: 8px;
+  left: 22px;
+  z-index: 2;
+  max-width: min(46%, 500px);
+  text-align: left;
+}
+
+.page-programs .framework-overlay-header .banner-label {
+  margin-bottom: 12px;
+}
+
+.page-programs .framework-overlay-header .section-title {
+  font-size: clamp(1.9rem, 3.1vw, 2.6rem);
+  line-height: 1.24;
+  margin-bottom: 14px;
+}
+
+.page-programs .framework-overlay-header .section-subtitle {
+  font-size: clamp(1rem, 1.25vw, 1.08rem);
+  color: rgba(240, 244, 252, 0.9);
+  line-height: 1.75;
+}
+
 .page-programs .growth-curve-svg {
   width: 100%;
   height: auto;
@@ -2191,6 +2220,13 @@ h2.banner-title {
     gap: 40px 36px;
     margin-top: 28px;
   }
+
+  .page-programs .framework-overlay-header {
+    position: static;
+    max-width: none;
+    padding: 0 22px;
+    margin-bottom: 24px;
+  }
 }
 
 @media (max-width: 900px) {
@@ -2236,6 +2272,13 @@ h2.banner-title {
     grid-template-columns: repeat(2, 1fr);
     gap: 40px 36px;
     margin-top: 28px;
+  }
+
+  .page-programs .framework-overlay-header {
+    position: static;
+    max-width: none;
+    padding: 0 22px;
+    margin-bottom: 24px;
   }
 
   .road-callout {
@@ -2378,6 +2421,11 @@ h2.banner-title {
     grid-template-columns: 1fr;
     gap: 0;
     margin-top: 24px;
+  }
+
+  .page-programs .framework-overlay-header {
+    padding: 0;
+    margin-bottom: 20px;
   }
 
   .page-programs .growth-stage-item {
