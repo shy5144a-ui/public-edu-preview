@@ -245,7 +245,10 @@ select {
 }
 
 .btn-submit-min {
-  min-width: 180px;
+  min-width: 240px;
+  padding: 16px 40px;
+  font-size: 1.02rem;
+  letter-spacing: -0.01em;
 }
 
 /* ==========================================================================
@@ -1185,7 +1188,7 @@ h2.banner-title {
    Contact Form — Seamless Dark Underline Style (contact.html)
    ========================================================================== */
 .contact-hero-banner {
-  padding: 136px 0 96px;
+  padding: 96px 0 44px;
 }
 
 .contact-hero-sub {
@@ -1195,21 +1198,21 @@ h2.banner-title {
 }
 
 .contact-hero-cta {
-  margin-top: 32px;
+  margin-top: 28px;
 }
 
 .contact-dark-section {
-  padding: 128px 0 148px;
+  padding: 56px 0 112px;
 }
 
 .contact-dark-wrapper {
-  max-width: 680px;
+  max-width: 860px;
   margin-inline: auto;
 }
 
 .contact-intro {
   text-align: center;
-  margin-bottom: 44px;
+  margin-bottom: 36px;
 }
 
 .contact-intro h2 {
@@ -1228,21 +1231,27 @@ h2.banner-title {
 
 .contact-intro-sub {
   text-align: left;
-  font-size: 0.98rem;
+  font-size: 1rem;
   font-weight: 600;
   color: var(--white);
-  margin-bottom: 24px;
+  margin-bottom: 32px;
+}
+
+.form-row-2col {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 28px;
 }
 
 .contact-underline-form .form-group {
-  margin-bottom: 30px;
+  margin-bottom: 28px;
 }
 
 .contact-underline-form .form-label {
   display: block;
-  font-size: 0.84rem;
+  font-size: 0.88rem;
   font-weight: 600;
-  color: var(--text-soft);
+  color: rgba(236, 240, 248, 0.88);
   margin-bottom: 10px;
 }
 
@@ -1253,44 +1262,45 @@ h2.banner-title {
 .form-line-input,
 .form-line-textarea {
   width: 100%;
-  padding: 10px 2px;
-  border: none;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.28);
-  border-radius: 0;
-  background: transparent;
+  padding: 13px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
   color: var(--white);
   font-size: 0.96rem;
-  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+  transition: border-color 0.18s ease, background 0.18s ease;
 }
 
 .form-line-input::placeholder,
 .form-line-textarea::placeholder,
 .form-inline-input::placeholder {
-  color: rgba(203, 213, 225, 0.36);
+  color: rgba(203, 213, 225, 0.44);
 }
 
 .form-line-input:focus,
 .form-line-textarea:focus {
   outline: none;
-  border-bottom-color: var(--gold);
-  box-shadow: 0 1px 0 0 var(--gold);
+  border-color: var(--gold);
+  background: rgba(255, 255, 255, 0.09);
+  box-shadow: none;
 }
 
 .form-line-textarea {
   resize: vertical;
-  min-height: 88px;
+  min-height: 112px;
+  line-height: 1.7;
 }
 
 .phone-triple {
   display: flex;
   align-items: center;
   gap: 10px;
-  max-width: 280px;
+  width: 100%;
 }
 
 .phone-triple .form-line-input {
   text-align: center;
-  padding: 8px 4px;
+  padding: 13px 8px;
 }
 
 .phone-dash {
@@ -1300,7 +1310,7 @@ h2.banner-title {
 .checkbox-stack {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 12px 24px;
+  gap: 12px 18px;
   margin-top: 8px;
 }
 
@@ -1308,10 +1318,21 @@ h2.banner-title {
   display: flex;
   align-items: center;
   gap: 10px;
-  font-size: 0.9rem;
-  color: rgba(255, 255, 255, 0.86);
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.88);
   cursor: pointer;
-  transition: color 0.16s ease;
+  transition: color 0.16s ease, background 0.16s ease;
+}
+
+.checkbox-stack .checkbox-item {
+  padding: 11px 14px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.checkbox-stack .checkbox-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--white);
 }
 
 .checkbox-item:hover {
@@ -1332,14 +1353,14 @@ h2.banner-title {
 }
 
 .form-inline-input {
-  width: 220px;
+  width: 260px;
   max-width: 100%;
-  padding: 4px 2px;
+  padding: 5px 8px;
   border: none;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.32);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.34);
   background: transparent;
   color: var(--white);
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   transition: border-color 0.18s ease;
 }
 
@@ -1349,16 +1370,16 @@ h2.banner-title {
 }
 
 .privacy-dark-box {
-  padding: 16px 18px;
-  background: rgba(6, 11, 22, 0.55);
-  border: 1px solid var(--line);
+  padding: 20px 22px;
+  background: rgba(255, 255, 255, 0.055);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 10px;
-  max-height: 132px;
+  max-height: 180px;
   overflow-y: auto;
-  font-size: 0.82rem;
-  color: var(--text-soft);
-  margin-bottom: 14px;
-  line-height: 1.65;
+  font-size: 0.88rem;
+  color: rgba(236, 240, 248, 0.86);
+  margin-bottom: 16px;
+  line-height: 1.78;
   scrollbar-width: thin;
   scrollbar-color: rgba(216, 190, 139, 0.4) transparent;
 }
@@ -1785,11 +1806,21 @@ h2.banner-title {
     grid-template-columns: 1fr;
   }
 
+  .form-row-2col {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
   .phone-triple {
     max-width: 100%;
   }
 
   .checkbox-stack {
     grid-template-columns: 1fr;
+  }
+
+  .btn-submit-min {
+    width: 100%;
+    max-width: 300px;
   }
 }
