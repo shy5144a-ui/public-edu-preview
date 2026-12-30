@@ -262,7 +262,8 @@ select {
 .home-hero.has-bg-video {
   position: relative;
   overflow: hidden;
-  min-height: 540px;
+  min-height: calc(100vh - var(--header-height));
+  padding: 96px 0 88px;
   display: flex;
   align-items: center;
 }
@@ -274,7 +275,7 @@ select {
   height: 100%;
   object-fit: cover;
   z-index: 0;
-  filter: saturate(0.92) brightness(0.98) contrast(1.04);
+  filter: saturate(0.96) brightness(1.04) contrast(1.04);
   pointer-events: none;
 }
 
@@ -282,7 +283,7 @@ select {
   position: absolute;
   inset: 0;
   z-index: 1;
-  background: rgba(10, 18, 34, 0.28);
+  background: rgba(10, 18, 34, 0.18);
   pointer-events: none;
 }
 
