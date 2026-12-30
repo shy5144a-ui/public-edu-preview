@@ -249,108 +249,6 @@ select {
 }
 
 /* ==========================================================================
-   Chapter-by-Chapter Spacious Flow (All Pages)
-   ========================================================================== */
-.chapter-section {
-  min-height: 78vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 132px 0;
-  text-align: center;
-  scroll-margin-top: var(--header-height);
-}
-
-.chapter-hero {
-  position: relative;
-  min-height: calc(100vh - var(--header-height));
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 72px 0 112px;
-  text-align: center;
-}
-
-.chapter-cta {
-  min-height: 56vh;
-  padding: 100px 0 148px;
-}
-
-.chapter-closing {
-  padding: 40px 0 148px;
-}
-
-.chapter-reading {
-  max-width: 700px;
-}
-
-.chapter-story-lead {
-  font-size: clamp(1.2rem, 2vw, 1.52rem);
-  font-weight: 700;
-  color: var(--white);
-  line-height: 1.78;
-  margin-bottom: 34px;
-}
-
-.chapter-story-sub {
-  font-size: clamp(1.02rem, 1.4vw, 1.14rem);
-  color: var(--text-soft);
-  line-height: 1.95;
-  margin-bottom: 0;
-}
-
-.scroll-cue {
-  position: absolute;
-  bottom: 32px;
-  left: 50%;
-  transform: translateX(-50%);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 8px;
-  opacity: 0.72;
-  transition: opacity 0.2s ease;
-}
-
-.scroll-cue:hover {
-  opacity: 1;
-}
-
-.scroll-cue-line {
-  display: block;
-  width: 1px;
-  height: 44px;
-  background: linear-gradient(180deg, rgba(216, 190, 139, 0) 0%, rgba(216, 190, 139, 0.85) 100%);
-  animation: chapterScrollPulse 2.4s ease-in-out infinite;
-}
-
-@keyframes chapterScrollPulse {
-  0%, 100% {
-    transform: scaleY(0.72);
-    opacity: 0.55;
-  }
-  50% {
-    transform: scaleY(1);
-    opacity: 1;
-  }
-}
-
-.chapter-reveal {
-  opacity: 0;
-  transform: translateY(18px);
-  transition:
-    opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.chapter-reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* ==========================================================================
    Home Hero & Subpage Banner
    ========================================================================== */
 .hero {
@@ -386,11 +284,11 @@ select {
 }
 
 .hero-desc {
-  font-size: clamp(1.04rem, 1.45vw, 1.16rem);
+  font-size: 1.08rem;
   color: var(--text-soft);
-  margin: 0 auto;
+  margin: 0 auto 48px;
   max-width: 680px;
-  line-height: 1.88;
+  line-height: 1.82;
 }
 
 .hero-story {
@@ -418,34 +316,34 @@ select {
 }
 
 .hero-tagline-box {
-  margin-top: 44px;
-  padding-top: 0;
+  margin-top: 76px;
+  padding-top: 16px;
 }
 
 .hero-tagline-en {
-  font-size: clamp(1.7rem, 3vw, 2.35rem);
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
   font-weight: 800;
   color: var(--gold-bright);
   letter-spacing: 0.02em;
-  margin-bottom: 18px;
+  margin-bottom: 14px;
 }
 
 .hero-tagline-ko {
-  font-size: 1.1rem;
+  font-size: 1.06rem;
   font-weight: 600;
   color: var(--white);
   margin: 0;
 }
 
 .home-cta-wrap {
-  margin-top: 0;
+  margin-top: 68px;
   text-align: center;
 }
 
 .home-cta-copy {
-  font-size: 1.16rem;
+  font-size: 1.05rem;
   color: var(--text-soft);
-  margin-bottom: 26px;
+  margin-bottom: 18px;
   font-weight: 600;
 }
 
@@ -506,8 +404,8 @@ h2.banner-title {
 }
 
 .section-header {
-  max-width: 660px;
-  margin: 0 auto 76px;
+  max-width: 640px;
+  margin: 0 auto 56px;
   text-align: center;
 }
 
@@ -515,22 +413,20 @@ h2.banner-title {
   font-size: clamp(1.6rem, 2.8vw, 2.15rem);
   font-weight: 800;
   color: var(--white);
-  line-height: 1.36;
+  line-height: 1.32;
   letter-spacing: -0.03em;
-  margin-bottom: 18px;
+  margin-bottom: 14px;
 }
 
 .section-subtitle {
-  font-size: 1rem;
+  font-size: 0.98rem;
   color: var(--text-soft);
-  line-height: 1.88;
 }
 
 .pillars-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 32px;
-  text-align: left;
+  gap: 24px;
 }
 
 .pillar-card {
@@ -538,8 +434,8 @@ h2.banner-title {
   overflow: hidden;
   background: rgba(255, 255, 255, 0.045);
   border: none;
-  border-radius: 18px;
-  padding: 44px 36px;
+  border-radius: 16px;
+  padding: 36px 30px;
   box-shadow: none;
   transition: transform 0.2s ease, background 0.2s ease;
 }
@@ -561,16 +457,16 @@ h2.banner-title {
 }
 
 .pillar-card h3 {
-  font-size: 1.2rem;
+  font-size: 1.15rem;
   font-weight: 700;
   color: var(--white);
-  margin-bottom: 14px;
+  margin-bottom: 10px;
 }
 
 .pillar-card p {
-  font-size: 0.96rem;
+  font-size: 0.93rem;
   color: var(--text-soft);
-  line-height: 1.9;
+  line-height: 1.72;
 }
 
 .card-en-sub {
@@ -585,8 +481,7 @@ h2.banner-title {
 .solution-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 32px;
-  text-align: left;
+  gap: 24px;
 }
 
 .solution-grid .pillar-card h3 {
@@ -594,23 +489,22 @@ h2.banner-title {
 }
 
 .solution-grid .card-en-sub {
-  margin-bottom: 16px;
+  margin-bottom: 14px;
 }
 
-/* 4-Step Process (about.html — Spacious 2x2 Grid) */
+/* 4-Step Process (about.html) */
 .process-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 32px;
-  text-align: left;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
 }
 
 .process-step {
   position: relative;
   background: rgba(255, 255, 255, 0.045);
   border: none;
-  border-radius: 18px;
-  padding: 40px 36px;
+  border-radius: 16px;
+  padding: 30px 24px;
   box-shadow: none;
   transition: transform 0.2s ease, background 0.2s ease;
 }
@@ -632,28 +526,41 @@ h2.banner-title {
   border: 1px solid rgba(216, 190, 139, 0.3);
   border-radius: 999px;
   padding: 4px 12px;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .process-step h3 {
-  font-size: 1.14rem;
+  font-size: 1.06rem;
   font-weight: 700;
   color: var(--white);
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .process-step p {
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   color: var(--text-soft);
-  line-height: 1.88;
+  line-height: 1.7;
 }
 
-/* Programs Grid (programs.html — Spacious 2-Column Grid) */
+@media (min-width: 901px) {
+  .process-step:not(:last-child)::after {
+    content: '›';
+    position: absolute;
+    top: 50%;
+    right: -16px;
+    transform: translateY(-50%);
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: rgba(216, 190, 139, 0.55);
+    pointer-events: none;
+  }
+}
+
+/* Programs Grid (programs.html) */
 .program-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 32px;
-  text-align: left;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
 }
 
 .program-card {
@@ -663,8 +570,8 @@ h2.banner-title {
   flex-direction: column;
   background: rgba(255, 255, 255, 0.045);
   border: none;
-  border-radius: 18px;
-  padding: 42px 36px;
+  border-radius: 16px;
+  padding: 34px 28px;
   box-shadow: none;
   transition: transform 0.2s ease, background 0.2s ease;
 }
@@ -677,47 +584,47 @@ h2.banner-title {
 }
 
 .program-card h3 {
-  font-size: 1.24rem;
+  font-size: 1.18rem;
   font-weight: 800;
   color: var(--white);
-  margin-bottom: 16px;
+  margin-bottom: 14px;
   letter-spacing: -0.015em;
 }
 
 .program-en-inline {
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   font-weight: 600;
   color: var(--gold);
-  margin-left: 4px;
+  margin-left: 3px;
 }
 
 .program-tagline {
-  font-size: 0.98rem;
+  font-size: 0.94rem;
   font-weight: 700;
   color: rgba(255, 255, 255, 0.95);
-  margin-bottom: 14px;
-  line-height: 1.6;
+  margin-bottom: 10px;
+  line-height: 1.5;
 }
 
 .program-desc {
-  font-size: 0.94rem;
+  font-size: 0.88rem;
   color: var(--text-soft);
-  line-height: 1.88;
-  margin-bottom: 26px;
+  line-height: 1.7;
+  margin-bottom: 20px;
 }
 
 .program-keywords-box {
   margin-top: auto;
-  padding-top: 18px;
+  padding-top: 16px;
   min-height: 70px;
-  border-top: 1px solid rgba(216, 190, 139, 0.36);
+  border-top: 1px solid rgba(216, 190, 139, 0.42);
 }
 
 .program-keywords {
-  font-size: 0.88rem;
+  font-size: 0.85rem;
   font-weight: 600;
   color: var(--gold-bright);
-  line-height: 1.72;
+  line-height: 1.65;
 }
 
 /* ==========================================================================
@@ -767,7 +674,7 @@ h2.banner-title {
 .framework-rows {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 18px;
 }
 
 .framework-row {
@@ -850,14 +757,14 @@ h2.banner-title {
 }
 
 .framework-footer-bar {
-  margin-top: 56px;
-  padding: 24px 32px;
+  margin-top: 28px;
+  padding: 20px 28px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.045);
   border: none;
   box-shadow: none;
   text-align: center;
-  font-size: 1.06rem;
+  font-size: 1.04rem;
   font-weight: 700;
   color: var(--white);
   letter-spacing: -0.015em;
@@ -885,8 +792,7 @@ h2.banner-title {
 }
 
 .contact-dark-section {
-  padding: 120px 0 156px;
-  scroll-margin-top: var(--header-height);
+  padding: 76px 0 104px;
 }
 
 .contact-dark-wrapper {
@@ -896,33 +802,33 @@ h2.banner-title {
 
 .contact-intro {
   text-align: center;
-  margin-bottom: 64px;
+  margin-bottom: 44px;
 }
 
 .contact-intro h2 {
-  font-size: 1.36rem;
+  font-size: 1.26rem;
   font-weight: 800;
   color: var(--white);
-  margin-bottom: 20px;
+  margin-bottom: 18px;
   letter-spacing: -0.02em;
 }
 
 .contact-intro p {
-  font-size: 0.98rem;
+  font-size: 0.95rem;
   color: var(--text-soft);
-  line-height: 1.9;
+  line-height: 1.75;
 }
 
 .contact-intro-sub {
   text-align: left;
-  font-size: 1rem;
+  font-size: 0.98rem;
   font-weight: 600;
   color: var(--white);
-  margin-bottom: 36px;
+  margin-bottom: 24px;
 }
 
 .contact-underline-form .form-group {
-  margin-bottom: 40px;
+  margin-bottom: 30px;
 }
 
 .contact-underline-form .form-label {
@@ -1266,16 +1172,6 @@ h2.banner-title {
     display: none;
   }
 
-  .scroll-cue-line {
-    animation: none;
-  }
-
-  .chapter-reveal {
-    opacity: 1;
-    transform: none;
-    transition: none;
-  }
-
   .page-home .hero-content,
   .page-banner .banner-label,
   .page-banner .banner-title,
@@ -1342,17 +1238,6 @@ h2.banner-title {
 
   .menu-toggle {
     display: inline-flex;
-  }
-
-  .chapter-section,
-  .chapter-cta {
-    min-height: auto;
-    padding: 84px 0;
-  }
-
-  .chapter-hero {
-    min-height: calc(100svh - var(--header-height));
-    padding: 64px 0 92px;
   }
 
   .hero {
