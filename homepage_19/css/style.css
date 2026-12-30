@@ -286,12 +286,7 @@ select {
   position: absolute;
   inset: 0;
   z-index: 1;
-  background: linear-gradient(
-    180deg,
-    rgba(10, 18, 34, 0.32) 0%,
-    rgba(10, 18, 34, 0.35) 81%,
-    #0c1528 100%
-  );
+  background: rgba(10, 18, 34, 0.32);
   pointer-events: none;
 }
 
