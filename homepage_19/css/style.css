@@ -1417,24 +1417,24 @@ h2.banner-title {
 .page-programs .growth-columns {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 44px;
-  margin-top: 24px;
+  gap: 0;
+  margin-top: 14px;
   align-items: start;
 }
 
 .page-programs .growth-stage-item {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  text-align: left;
+  align-items: center;
+  text-align: center;
   background: transparent;
   border: none;
-  padding: 0;
+  padding: 0 22px;
 }
 
 .page-programs .growth-stage-icon {
-  width: 28px;
-  height: 28px;
+  width: 36px;
+  height: 36px;
   color: var(--gold);
   margin-bottom: 16px;
   display: inline-flex;
@@ -1448,13 +1448,14 @@ h2.banner-title {
 }
 
 .page-programs .growth-stage-icon svg {
-  width: 28px;
-  height: 28px;
+  width: 36px;
+  height: 36px;
   display: block;
 }
 
 .page-programs .growth-level {
   display: block;
+  text-align: center;
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -1468,6 +1469,7 @@ h2.banner-title {
 
 .page-programs .growth-en {
   display: block;
+  text-align: center;
   font-size: 0.9rem;
   font-weight: 500;
   color: rgba(182, 196, 220, 0.76);
@@ -1476,6 +1478,7 @@ h2.banner-title {
 }
 
 .page-programs .growth-ko {
+  text-align: center;
   font-size: 1.34rem;
   font-weight: 800;
   color: var(--white);
@@ -1500,6 +1503,7 @@ h2.banner-title {
 }
 
 .page-programs .growth-desc {
+  width: 100%;
   text-align: left;
   font-size: 0.95rem;
   color: rgba(236, 240, 248, 0.86);
@@ -2353,8 +2357,26 @@ h2.banner-title {
 
   .page-programs .growth-stage-item {
     position: relative;
+    align-items: flex-start;
+    text-align: left;
     padding: 0 0 34px 26px;
     border-left: 1.5px dashed rgba(216, 190, 139, 0.32);
+  }
+
+  .page-programs .growth-level,
+  .page-programs .growth-en,
+  .page-programs .growth-ko {
+    text-align: left;
+  }
+
+  .page-programs .growth-stage-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .page-programs .growth-stage-icon svg {
+    width: 32px;
+    height: 32px;
   }
 
   .page-programs .growth-stage-item:last-child {
