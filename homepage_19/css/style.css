@@ -262,8 +262,8 @@ select {
 .home-hero.has-bg-video {
   position: relative;
   overflow: hidden;
-  min-height: clamp(460px, 66vh, 600px);
-  padding: 72px 0 64px;
+  min-height: clamp(500px, 70vh, 650px);
+  padding: 80px 0 72px;
   display: flex;
   align-items: center;
 }
@@ -484,7 +484,7 @@ h2.banner-title {
 }
 
 .page-home .section-compact-top {
-  padding: 40px 0 76px;
+  padding: 58px 0 88px;
   background: linear-gradient(180deg, #0c1528 0%, #0a1222 100%);
 }
 
