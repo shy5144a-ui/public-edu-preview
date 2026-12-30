@@ -1130,9 +1130,9 @@ h2.banner-title {
 .road-stage {
   position: relative;
   width: 100%;
-  max-width: 980px;
-  margin: 0 auto 24px;
-  aspect-ratio: 1000 / 450;
+  max-width: 1000px;
+  margin: 0 auto 20px;
+  aspect-ratio: 1000 / 520;
 }
 
 .road-svg {
@@ -1156,33 +1156,33 @@ h2.banner-title {
 }
 
 .road-callout-1 {
-  left: 14.5%;
-  top: 75%;
+  left: 11%;
+  top: 78%;
 }
 
 .road-callout-2 {
-  left: 38%;
-  top: 63%;
+  left: 35.5%;
+  top: 66%;
 }
 
 .road-callout-3 {
-  left: 61%;
-  top: 52%;
+  left: 60%;
+  top: 54.5%;
 }
 
 .road-callout-4 {
-  left: 78.5%;
-  top: 23%;
+  left: 79%;
+  top: 30%;
   border-left-color: rgba(235, 216, 174, 0.72);
 }
 
 .road-badge {
   display: block;
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   color: rgba(176, 190, 216, 0.92);
-  margin-bottom: 4px;
+  margin-bottom: 6px;
 }
 
 .road-badge-gold {
@@ -1194,7 +1194,7 @@ h2.banner-title {
   font-weight: 800;
   color: var(--white);
   line-height: 1.3;
-  margin-bottom: 6px;
+  margin-bottom: 8px;
   letter-spacing: -0.02em;
 }
 
@@ -1204,14 +1204,18 @@ h2.banner-title {
 
 .road-callout p {
   font-size: 0.87rem;
-  color: rgba(236, 240, 248, 0.84);
-  line-height: 1.62;
+  color: rgba(236, 240, 248, 0.86);
+  line-height: 1.65;
   white-space: nowrap;
 }
 
 .page-programs .framework-section {
   padding-top: 136px;
   padding-bottom: 144px;
+}
+
+.page-programs .framework-section .section-header {
+  margin-bottom: 58px;
 }
 
 .page-programs .home-cta-wrap {
