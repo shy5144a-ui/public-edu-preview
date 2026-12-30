@@ -31,6 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const companyInput = document.getElementById('company');
     const managerInput = document.getElementById('manager');
     const emailInput = document.getElementById('email');
+    const scheduleInput = document.getElementById('schedule');
     const messageInput = document.getElementById('message');
     const privacyInput = document.getElementById('privacyAgree');
 
@@ -97,6 +98,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const p2Val = p2 ? p2.value.trim() : '';
       const p3Val = p3 ? p3.value.trim() : '';
       const email = emailInput.value.trim();
+      const schedule = scheduleInput ? scheduleInput.value.trim() : '';
       const message = messageInput.value.trim();
       const privacy = privacyInput.checked;
       const checkedTypes = Array.from(
@@ -131,6 +133,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
       if (otherCheck && otherCheck.checked && otherText && !otherText.value.trim()) {
         showError('기타 문의 유형의 내용을 입력해 주세요.', otherText);
+        return;
+      }
+
+      if (!schedule) {
+        showError('교육 예정 시기를 입력해 주세요.', scheduleInput);
         return;
       }
 
