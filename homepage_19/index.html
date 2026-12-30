@@ -10,10 +10,6 @@
 </head>
 
 <body class="page-home">
-  <!-- Translucent Paper-Turn Entrance Overlay -->
-  <div class="paper-stage" aria-hidden="true">
-    <div class="paper-sheet"></div>
-  </div>
   <a class="skip-link" href="#main-content">본문 바로가기</a>
 
   <header class="site-header">
@@ -45,41 +41,68 @@
     <a href="contact.html">교육문의</a>
   </nav>
 
-  <main id="main-content">
-    <section class="hero">
+  <main id="main-content" class="home-story-main">
+    <!-- Section 01. 브랜드 정체성 -->
+    <section class="home-chapter home-chapter-1" aria-labelledby="home-identity-title">
       <div class="container">
-        <div class="hero-content">
-          <h1 class="hero-title">사람을 성장시키고,<br />조직의 미래를 설계합니다</h1>
-          <p class="hero-eyebrow">Elevate People. Transform Organizations.</p>
-          <p class="hero-desc">
-            사람의 성장이 조직의 변화가 되고, 조직의 변화가 더 큰 가치를 만듭니다.
+        <div class="home-chapter-inner home-hero-enter">
+          <h1 id="home-identity-title" class="home-chapter-title home-chapter-title-xl">
+            사람을 성장시키고,<br />
+            조직의 미래를 설계합니다.
+          </h1>
+          <p class="home-chapter-sub home-chapter-sub-gold">
+            Elevate People. Transform Organizations.
           </p>
-          <p class="hero-story">
-            급변하는 시대, 조직에 필요한 것은 변화에 대응하는 역량과 끊임없이 성장하는 사람입니다.<br />
-            밸류업컨설팅은 맞춤형 교육 솔루션을 통해 개인의 성장, 조직의 혁신, 지속가능한 성과를 만들어갑니다.
+        </div>
+      </div>
+      <a href="#section-philosophy" class="home-scroll-cue" aria-label="다음 섹션으로 스크롤">
+        <span class="home-scroll-label" aria-hidden="true">SCROLL</span>
+        <span class="home-scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- Section 02. 기업 철학 -->
+    <section id="section-philosophy" class="home-chapter home-chapter-2 home-reveal" aria-labelledby="home-philosophy-title">
+      <div class="container">
+        <div class="home-chapter-inner">
+          <h2 id="home-philosophy-title" class="home-chapter-title">
+            사람의 성장이<br />
+            조직의 변화가 됩니다.
+          </h2>
+          <p class="home-chapter-sub">
+            맞춤형 교육 솔루션을 통해 개인의 성장,<br />
+            조직의 혁신, 지속가능한 성과를 만들어갑니다.
           </p>
-          <p class="hero-partner-line">
-            사람을 성장시키고 조직의 미래를 설계하는 HRD 파트너.
-          </p>
-          <div class="hero-tagline-box">
-            <p class="hero-tagline-en">
-              Value Up, Beyond Learning.
-            </p>
-            <p class="hero-tagline-ko">
-              교육을 넘어 더 높은 가치와 지속적인 성장으로 나아갑니다.
-            </p>
-          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section-compact-top">
+    <!-- Section 03. 브랜드 가치 -->
+    <section id="section-value" class="home-chapter home-chapter-3 home-reveal" aria-labelledby="home-value-title">
       <div class="container">
-        <div class="home-cta-wrap">
-          <p class="home-cta-copy">
-            조직에 맞는 변화 설계, 경험해 보세요
+        <div class="home-chapter-inner">
+          <h2 id="home-value-title" class="home-chapter-title home-chapter-title-brand">
+            Value Up, Beyond Learning.
+          </h2>
+          <p class="home-chapter-sub">
+            교육을 넘어 더 높은 가치와<br />
+            지속적인 성장으로 나아갑니다.
           </p>
-          <a href="contact.html" class="btn btn-primary btn-pill">지금 바로 변화 설계 요청하기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04. 고객 행동 유도 -->
+    <section id="section-cta" class="home-chapter home-chapter-4 home-reveal" aria-labelledby="home-cta-title">
+      <div class="container">
+        <div class="home-chapter-inner">
+          <h2 id="home-cta-title" class="home-chapter-title">
+            조직의 새로운 가능성,<br />
+            함께 설계하겠습니다.
+          </h2>
+          <div class="home-chapter-action">
+            <a href="contact.html" class="btn btn-primary btn-pill">맞춤형 교육 문의하기</a>
+          </div>
         </div>
       </div>
     </section>
