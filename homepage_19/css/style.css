@@ -943,17 +943,42 @@ h2.banner-title {
 }
 
 .framework-footer-bar {
-  margin-top: 28px;
-  padding: 20px 28px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.18);
+  position: relative;
+  margin-top: 52px;
+  padding: 26px 24px;
+  border-radius: 0;
+  background: linear-gradient(90deg, transparent 0%, rgba(216, 190, 139, 0.08) 50%, transparent 100%);
   border: none;
   box-shadow: none;
   text-align: center;
-  font-size: 1.04rem;
-  font-weight: 700;
-  color: var(--white);
+  font-size: clamp(1.02rem, 1.4vw, 1.16rem);
+  font-weight: 600;
+  color: rgba(248, 249, 252, 0.92);
   letter-spacing: -0.015em;
+  line-height: 1.6;
+}
+
+.framework-footer-bar::before,
+.framework-footer-bar::after {
+  content: '';
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(216, 190, 139, 0.48) 50%, transparent 100%);
+}
+
+.framework-footer-bar::before {
+  top: 0;
+}
+
+.framework-footer-bar::after {
+  bottom: 0;
+}
+
+.framework-highlight {
+  color: var(--gold-bright);
+  font-weight: 800;
 }
 
 .framework-footer-spaced {
