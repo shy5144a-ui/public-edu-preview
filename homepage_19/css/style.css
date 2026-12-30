@@ -1438,12 +1438,10 @@ h2.banner-title {
 }
 
 .page-programs .framework-overlay-header {
-  position: absolute;
-  top: 8px;
-  left: 22px;
-  z-index: 2;
-  max-width: min(46%, 500px);
-  text-align: left;
+  position: static;
+  max-width: 680px;
+  margin: 0 auto 16px;
+  text-align: center;
 }
 
 .page-programs .framework-overlay-header .banner-label {
@@ -2222,10 +2220,10 @@ h2.banner-title {
   }
 
   .page-programs .framework-overlay-header {
-    position: static;
-    max-width: none;
-    padding: 0 22px;
-    margin-bottom: 24px;
+    max-width: 680px;
+    padding: 0;
+    margin: 0 auto 24px;
+    text-align: center;
   }
 }
 
@@ -2275,10 +2273,10 @@ h2.banner-title {
   }
 
   .page-programs .framework-overlay-header {
-    position: static;
-    max-width: none;
-    padding: 0 22px;
-    margin-bottom: 24px;
+    max-width: 680px;
+    padding: 0;
+    margin: 0 auto 24px;
+    text-align: center;
   }
 
   .road-callout {
@@ -2425,7 +2423,8 @@ h2.banner-title {
 
   .page-programs .framework-overlay-header {
     padding: 0;
-    margin-bottom: 20px;
+    margin: 0 auto 20px;
+    text-align: center;
   }
 
   .page-programs .growth-stage-item {
