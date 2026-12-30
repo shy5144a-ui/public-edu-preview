@@ -960,6 +960,122 @@ h2.banner-title {
   margin-top: 48px;
 }
 
+/* Ascending Staircase Training Framework (programs.html) */
+.stairs-intro {
+  font-size: 0.98rem;
+  color: var(--text-soft);
+  margin: -18px 0 44px;
+  line-height: 1.75;
+}
+
+.framework-stairs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  align-items: end;
+}
+
+.stair-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 28px 24px 26px;
+  border-radius: 16px 16px 8px 8px;
+  border-top: 3px solid transparent;
+  transition: transform 0.22s ease, background 0.22s ease;
+}
+
+.stair-card:hover {
+  transform: translateY(-4px);
+}
+
+.stair-1 {
+  min-height: 230px;
+  background: linear-gradient(180deg, rgba(36, 56, 88, 0.42) 0%, rgba(16, 26, 46, 0.55) 100%);
+  border-top-color: rgba(148, 175, 214, 0.55);
+}
+
+.stair-2 {
+  min-height: 280px;
+  background: linear-gradient(180deg, rgba(44, 72, 114, 0.52) 0%, rgba(18, 30, 54, 0.62) 100%);
+  border-top-color: rgba(122, 162, 224, 0.72);
+}
+
+.stair-3 {
+  min-height: 332px;
+  background: linear-gradient(180deg, rgba(56, 92, 146, 0.58) 0%, rgba(22, 37, 66, 0.68) 100%);
+  border-top-color: rgba(154, 190, 245, 0.88);
+}
+
+.stair-4 {
+  min-height: 386px;
+  background: linear-gradient(180deg, rgba(216, 190, 139, 0.24) 0%, rgba(138, 114, 68, 0.14) 100%);
+  border-top-color: var(--gold-bright);
+}
+
+.stair-level {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+.stair-4 .stair-level {
+  color: var(--gold-bright);
+}
+
+.stair-en {
+  font-size: 1.24rem;
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin-bottom: 4px;
+}
+
+.stair-ko {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: rgba(236, 240, 248, 0.78);
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stair-4 .stair-ko {
+  color: var(--gold-bright);
+  border-bottom-color: rgba(216, 190, 139, 0.28);
+}
+
+.stair-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.stair-list li {
+  position: relative;
+  padding-left: 14px;
+  font-size: 0.9rem;
+  color: rgba(248, 249, 252, 0.88);
+  line-height: 1.5;
+}
+
+.stair-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--gold);
+  opacity: 0.8;
+}
+
 /* ==========================================================================
    Contact Form — Seamless Dark Underline Style (contact.html)
    ========================================================================== */
@@ -1446,6 +1562,19 @@ h2.banner-title {
   .process-node-bl { order: 3; }
   .process-node-tl { order: 4; }
 
+  .framework-stairs {
+    grid-template-columns: repeat(2, 1fr);
+    align-items: stretch;
+  }
+
+  .stair-1,
+  .stair-2,
+  .stair-3,
+  .stair-4 {
+    min-height: auto;
+    border-radius: 16px;
+  }
+
   .pillars-grid,
   .program-grid,
   .process-grid {
@@ -1516,6 +1645,7 @@ h2.banner-title {
     margin-top: 44px;
   }
 
+  .framework-stairs,
   .pillars-grid,
   .solution-grid,
   .program-grid,
