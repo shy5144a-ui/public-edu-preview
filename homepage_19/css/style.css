@@ -1325,7 +1325,7 @@ h2.banner-title {
 }
 
 .page-programs .page-banner {
-  padding: 120px 0 64px;
+  padding: 136px 0 116px;
 }
 
 .page-programs .page-banner .container {
@@ -1345,7 +1345,7 @@ h2.banner-title {
 }
 
 .page-programs .framework-section {
-  padding-top: 96px;
+  padding-top: 136px;
   padding-bottom: 136px;
 }
 
@@ -2394,11 +2394,11 @@ h2.banner-title {
   }
 
   .page-programs .page-banner {
-    padding: 80px 0 44px;
+    padding: 88px 0 64px;
   }
 
   .page-programs .framework-section {
-    padding: 68px 0 80px;
+    padding: 84px 0 80px;
   }
 
   .page-programs .chapter-programs {
