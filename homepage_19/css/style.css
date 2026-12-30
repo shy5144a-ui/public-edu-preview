@@ -467,7 +467,7 @@ h2.banner-title {
 }
 
 .chapter-cta-band {
-  padding: 128px 0 144px;
+  padding: 20px 0 144px;
 }
 
 .chapter-tone-soft {
@@ -748,33 +748,27 @@ h2.banner-title {
 }
 
 .page-about .chapter-tone-soft {
-  background: linear-gradient(
-    180deg,
-    rgba(22, 37, 68, 0) 0%,
-    rgba(22, 37, 68, 0.38) 14%,
-    rgba(16, 28, 54, 0.34) 86%,
-    rgba(16, 28, 54, 0) 100%
-  );
+  background: linear-gradient(180deg,
+      rgba(22, 37, 68, 0) 0%,
+      rgba(22, 37, 68, 0.38) 14%,
+      rgba(16, 28, 54, 0.34) 86%,
+      rgba(16, 28, 54, 0) 100%);
 }
 
 .page-about .chapter-tone-deep {
-  background: linear-gradient(
-    180deg,
-    rgba(5, 9, 19, 0) 0%,
-    rgba(5, 9, 19, 0.44) 14%,
-    rgba(7, 13, 27, 0.48) 86%,
-    rgba(7, 13, 27, 0) 100%
-  );
+  background: linear-gradient(180deg,
+      rgba(5, 9, 19, 0) 0%,
+      rgba(5, 9, 19, 0.44) 14%,
+      rgba(7, 13, 27, 0.48) 86%,
+      rgba(7, 13, 27, 0) 100%);
 }
 
 .page-about .chapter-cta-band.chapter-tone-soft {
-  background: linear-gradient(
-    180deg,
-    rgba(22, 37, 68, 0) 0%,
-    rgba(22, 37, 68, 0.32) 22%,
-    rgba(14, 24, 46, 0.24) 82%,
-    rgba(10, 18, 34, 0) 100%
-  );
+  background: linear-gradient(180deg,
+      rgba(22, 37, 68, 0) 0%,
+      rgba(22, 37, 68, 0.32) 22%,
+      rgba(14, 24, 46, 0.24) 82%,
+      rgba(10, 18, 34, 0) 100%);
 }
 
 /* 4-Step Process (about.html) */
@@ -1596,7 +1590,7 @@ h2.banner-title {
 }
 
 .page-programs .chapter-programs {
-  padding: 136px 0;
+  padding: 40px 0;
 }
 
 .page-programs .chapter-programs .section-header {
@@ -1675,33 +1669,27 @@ h2.banner-title {
 }
 
 .page-programs .chapter-tone-soft {
-  background: linear-gradient(
-    180deg,
-    rgba(22, 37, 68, 0) 0%,
-    rgba(22, 37, 68, 0.38) 14%,
-    rgba(16, 28, 54, 0.34) 86%,
-    rgba(16, 28, 54, 0) 100%
-  );
+  background: linear-gradient(180deg,
+      rgba(22, 37, 68, 0) 0%,
+      rgba(22, 37, 68, 0.38) 14%,
+      rgba(16, 28, 54, 0.34) 86%,
+      rgba(16, 28, 54, 0) 100%);
 }
 
 .page-programs .chapter-tone-deep {
-  background: linear-gradient(
-    180deg,
-    rgba(5, 9, 19, 0) 0%,
-    rgba(5, 9, 19, 0.44) 14%,
-    rgba(7, 13, 27, 0.48) 86%,
-    rgba(7, 13, 27, 0) 100%
-  );
+  background: linear-gradient(180deg,
+      rgba(5, 9, 19, 0) 0%,
+      rgba(5, 9, 19, 0.44) 14%,
+      rgba(7, 13, 27, 0.48) 86%,
+      rgba(7, 13, 27, 0) 100%);
 }
 
 .page-programs .chapter-cta-band.chapter-tone-soft {
-  background: linear-gradient(
-    180deg,
-    rgba(22, 37, 68, 0) 0%,
-    rgba(22, 37, 68, 0.32) 22%,
-    rgba(14, 24, 46, 0.24) 82%,
-    rgba(10, 18, 34, 0) 100%
-  );
+  background: linear-gradient(180deg,
+      rgba(22, 37, 68, 0) 0%,
+      rgba(22, 37, 68, 0.32) 22%,
+      rgba(14, 24, 46, 0.24) 82%,
+      rgba(10, 18, 34, 0) 100%);
 }
 
 .page-programs .home-cta-wrap {
@@ -2062,13 +2050,11 @@ h2.banner-title {
   position: absolute;
   inset: 0;
   transform-origin: left center;
-  background: linear-gradient(
-    108deg,
-    rgba(255, 255, 255, 0.42) 0%,
-    rgba(224, 198, 148, 0.24) 36%,
-    rgba(255, 255, 255, 0.38) 68%,
-    rgba(255, 255, 255, 0.52) 100%
-  );
+  background: linear-gradient(108deg,
+      rgba(255, 255, 255, 0.42) 0%,
+      rgba(224, 198, 148, 0.24) 36%,
+      rgba(255, 255, 255, 0.38) 68%,
+      rgba(255, 255, 255, 0.52) 100%);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-right: 2px solid rgba(255, 255, 255, 0.72);
@@ -2084,14 +2070,17 @@ h2.banner-title {
     transform: rotateY(0deg) skewY(0deg);
     opacity: 0.98;
   }
+
   28% {
     transform: rotateY(-24deg) skewY(-1deg);
     opacity: 0.95;
   }
+
   65% {
     transform: rotateY(-68deg) skewY(-2deg);
     opacity: 0.8;
   }
+
   100% {
     transform: rotateY(-108deg) skewY(-2.5deg);
     opacity: 0;
@@ -2099,10 +2088,12 @@ h2.banner-title {
 }
 
 @keyframes paperStageHide {
+
   0%,
   96% {
     visibility: visible;
   }
+
   100% {
     visibility: hidden;
   }
@@ -2118,6 +2109,7 @@ h2.banner-title {
     transform: translateY(36px);
     filter: blur(3px);
   }
+
   100% {
     opacity: 1;
     transform: translateY(0);
@@ -2142,6 +2134,7 @@ h2.banner-title {
     opacity: 0;
     transform: translateY(38px);
   }
+
   100% {
     opacity: 1;
     transform: translateY(0);
@@ -2205,6 +2198,7 @@ h2.banner-title {
 }
 
 @media (max-width: 1020px) {
+
   .process-infographic,
   .page-about .process-infographic {
     grid-template-columns: 1fr;
@@ -2246,10 +2240,21 @@ h2.banner-title {
     max-width: none;
   }
 
-  .process-node-tr { order: 1; }
-  .process-node-br { order: 2; }
-  .process-node-bl { order: 3; }
-  .process-node-tl { order: 4; }
+  .process-node-tr {
+    order: 1;
+  }
+
+  .process-node-br {
+    order: 2;
+  }
+
+  .process-node-bl {
+    order: 3;
+  }
+
+  .process-node-tl {
+    order: 4;
+  }
 
   .page-programs .growth-columns {
     grid-template-columns: repeat(2, 1fr);
@@ -2266,6 +2271,7 @@ h2.banner-title {
 }
 
 @media (max-width: 900px) {
+
   .philosophy-list,
   .page-about .philosophy-list {
     grid-template-columns: 1fr;
