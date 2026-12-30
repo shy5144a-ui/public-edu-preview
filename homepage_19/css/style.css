@@ -275,7 +275,7 @@ select {
   height: 100%;
   object-fit: cover;
   z-index: 0;
-  filter: saturate(0.96) brightness(1.04) contrast(1.04);
+  filter: saturate(1.02) brightness(1) contrast(1.03);
   pointer-events: none;
 }
 
@@ -283,13 +283,40 @@ select {
   position: absolute;
   inset: 0;
   z-index: 1;
-  background: rgba(10, 18, 34, 0.18);
+  background: linear-gradient(
+    180deg,
+    rgba(10, 18, 34, 0.32) 0%,
+    rgba(10, 18, 34, 0.35) 81%,
+    #0c1528 100%
+  );
   pointer-events: none;
 }
 
 .home-hero.has-bg-video .container {
   position: relative;
   z-index: 2;
+}
+
+.page-home .hero-title {
+  margin-bottom: 38px;
+  text-shadow: 0 2px 18px rgba(6, 11, 22, 0.34);
+}
+
+.page-home .hero-story {
+  font-size: clamp(1.04rem, 1.35vw, 1.12rem);
+  color: rgba(255, 255, 255, 0.94);
+  line-height: 2.08;
+  margin: 0 auto 38px;
+  text-shadow: 0 1px 12px rgba(6, 11, 22, 0.36);
+}
+
+.page-home .hero-partner-line {
+  font-size: clamp(1.02rem, 1.3vw, 1.1rem);
+  font-weight: 600;
+  color: var(--gold-bright);
+  letter-spacing: -0.01em;
+  line-height: 1.8;
+  text-shadow: 0 1px 12px rgba(6, 11, 22, 0.36);
 }
 
 .hero-content {
@@ -455,7 +482,7 @@ h2.banner-title {
 
 .page-home .section-compact-top {
   padding: 124px 0 148px;
-  background: linear-gradient(180deg, rgba(20, 34, 62, 0.34) 0%, rgba(10, 18, 34, 0.12) 100%);
+  background: linear-gradient(180deg, #0c1528 0%, #0a1222 100%);
 }
 
 .section-subtle {
