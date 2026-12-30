@@ -153,26 +153,84 @@
           </p>
         </div>
 
-        <div class="process-grid">
-          <div class="process-step">
-            <div class="process-step-num">STEP 01</div>
+        <div class="process-infographic">
+          <!-- STEP 04 (Top-Left on PC, 4th on Mobile) -->
+          <div class="process-node process-node-tl">
+            <span class="process-pill pill-step-4">STEP 04</span>
+            <h3>결과 공유 및 팔로우업</h3>
+            <p>교육 만족도 조사와 성과 분석을 통해 지속적인 교육 개선과 효과를 지원합니다.</p>
+          </div>
+
+          <!-- Center Circular Loop SVG -->
+          <div class="process-ring-wrap" aria-hidden="true">
+            <svg class="process-ring-svg" viewBox="0 0 360 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="arcGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#e8d4a8" />
+                  <stop offset="100%" stop-color="#c9ab72" />
+                </linearGradient>
+                <linearGradient id="arcGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#486ca6" />
+                  <stop offset="100%" stop-color="#2c4878" />
+                </linearGradient>
+                <linearGradient id="arcGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#2f5678" />
+                  <stop offset="100%" stop-color="#1d3852" />
+                </linearGradient>
+                <linearGradient id="arcGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#9e8557" />
+                  <stop offset="100%" stop-color="#6e5a38" />
+                </linearGradient>
+              </defs>
+
+              <!-- 01 Top-Right Arc -->
+              <path d="M 197.8 35.1 A 146 146 0 0 1 318.9 134.9 L 329.3 131.5 L 305.8 173.4 L 270.4 150.6 L 280.8 147.2 A 106 106 0 0 0 192.9 74.8 Z" fill="url(#arcGrad1)" />
+              <text x="262" y="92" text-anchor="middle" dominant-baseline="central" transform="rotate(42 262 92)" fill="#0a1222" font-size="14.5" font-weight="800" letter-spacing="0.02em">Diagnose</text>
+
+              <!-- 02 Bottom-Right Arc -->
+              <g transform="rotate(90 180 180)">
+                <path d="M 197.8 35.1 A 146 146 0 0 1 318.9 134.9 L 329.3 131.5 L 305.8 173.4 L 270.4 150.6 L 280.8 147.2 A 106 106 0 0 0 192.9 74.8 Z" fill="url(#arcGrad2)" />
+              </g>
+              <text x="268" y="262" text-anchor="middle" dominant-baseline="central" transform="rotate(-48 268 262)" fill="#f8f9fc" font-size="14.5" font-weight="800" letter-spacing="0.02em">Design</text>
+
+              <!-- 03 Bottom-Left Arc -->
+              <g transform="rotate(180 180 180)">
+                <path d="M 197.8 35.1 A 146 146 0 0 1 318.9 134.9 L 329.3 131.5 L 305.8 173.4 L 270.4 150.6 L 280.8 147.2 A 106 106 0 0 0 192.9 74.8 Z" fill="url(#arcGrad3)" />
+              </g>
+              <text x="98" y="268" text-anchor="middle" dominant-baseline="central" transform="rotate(42 98 268)" fill="#f8f9fc" font-size="14.5" font-weight="800" letter-spacing="0.02em">Execute</text>
+
+              <!-- 04 Top-Left Arc -->
+              <g transform="rotate(270 180 180)">
+                <path d="M 197.8 35.1 A 146 146 0 0 1 318.9 134.9 L 329.3 131.5 L 305.8 173.4 L 270.4 150.6 L 280.8 147.2 A 106 106 0 0 0 192.9 74.8 Z" fill="url(#arcGrad4)" />
+              </g>
+              <text x="92" y="98" text-anchor="middle" dominant-baseline="central" transform="rotate(-48 92 98)" fill="#f8f9fc" font-size="13.5" font-weight="800" letter-spacing="0.02em">Follow-up</text>
+
+              <!-- Center Hub -->
+              <circle cx="180" cy="180" r="82" fill="rgba(255, 255, 255, 0.04)" stroke="rgba(216, 190, 139, 0.22)" stroke-width="1" />
+              <text x="180" y="168" text-anchor="middle" fill="#d8be8b" font-size="11.5" font-weight="700" letter-spacing="0.18em">VALUE UP</text>
+              <text x="180" y="193" text-anchor="middle" fill="#f8f9fc" font-size="16" font-weight="800" letter-spacing="-0.01em">Process Loop</text>
+            </svg>
+          </div>
+
+          <!-- STEP 01 (Top-Right on PC, 1st on Mobile) -->
+          <div class="process-node process-node-tr">
+            <span class="process-pill pill-step-1">STEP 01</span>
             <h3>사전 진단 및 협의</h3>
             <p>담당자 미팅 및 니즈파악을 통해 교육 목적, 대상자 특성, 현업 이슈를 파악합니다.</p>
           </div>
-          <div class="process-step">
-            <div class="process-step-num">STEP 02</div>
-            <h3>맞춤 커리큘럼 설계</h3>
-            <p>니즈를 반영해 최적의 모듈, 실습 과제, 강사진 및 운영 일정을 제안합니다.</p>
-          </div>
-          <div class="process-step">
-            <div class="process-step-num">STEP 03</div>
+
+          <!-- STEP 03 (Bottom-Left on PC, 3rd on Mobile) -->
+          <div class="process-node process-node-bl">
+            <span class="process-pill pill-step-3">STEP 03</span>
             <h3>몰입형 교육 실행</h3>
             <p>현업 사례 중심의 참여형 워크숍과 실습을 통해 구성원의 자발적 몰입을 이끌어냅니다.</p>
           </div>
-          <div class="process-step">
-            <div class="process-step-num">STEP 04</div>
-            <h3>결과 공유 및 팔로우업</h3>
-            <p>교육 만족도 조사와 성과 분석을 통해 지속적인 교육 개선과 효과를 지원합니다.</p>
+
+          <!-- STEP 02 (Bottom-Right on PC, 2nd on Mobile) -->
+          <div class="process-node process-node-br">
+            <span class="process-pill pill-step-2">STEP 02</span>
+            <h3>맞춤 커리큘럼 설계</h3>
+            <p>니즈를 반영해 최적의 모듈, 실습 과제, 강사진 및 운영 일정을 제안합니다.</p>
           </div>
         </div>
 

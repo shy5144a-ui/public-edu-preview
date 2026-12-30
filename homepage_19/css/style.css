@@ -629,6 +629,110 @@ h2.banner-title {
   }
 }
 
+/* Circular 4-Step Process Infographic (about.html) */
+.process-infographic {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  gap: 44px 36px;
+  align-items: center;
+  max-width: 1040px;
+  margin-inline: auto;
+}
+
+.process-ring-wrap {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.process-ring-svg {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  filter: drop-shadow(0 16px 32px rgba(0, 0, 0, 0.32));
+}
+
+.process-node {
+  display: flex;
+  flex-direction: column;
+}
+
+.process-node-tl {
+  grid-column: 1;
+  grid-row: 1;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.process-node-bl {
+  grid-column: 1;
+  grid-row: 2;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.process-node-tr {
+  grid-column: 3;
+  grid-row: 1;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.process-node-br {
+  grid-column: 3;
+  grid-row: 2;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.process-pill {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  padding: 6px 18px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.pill-step-1 {
+  background: linear-gradient(135deg, #e8d4a8 0%, #c9ab72 100%);
+  color: #0a1222;
+}
+
+.pill-step-2 {
+  background: linear-gradient(135deg, #486ca6 0%, #2c4878 100%);
+  color: #f8f9fc;
+}
+
+.pill-step-3 {
+  background: linear-gradient(135deg, #2f5678 0%, #1d3852 100%);
+  color: #f8f9fc;
+}
+
+.pill-step-4 {
+  background: linear-gradient(135deg, #9e8557 0%, #6e5a38 100%);
+  color: #f8f9fc;
+}
+
+.process-node h3 {
+  font-size: 1.18rem;
+  font-weight: 800;
+  color: var(--white);
+  margin-bottom: 10px;
+  letter-spacing: -0.02em;
+}
+
+.process-node p {
+  font-size: 0.93rem;
+  color: var(--text-soft);
+  line-height: 1.76;
+  max-width: 300px;
+}
+
 /* Programs Grid (programs.html) */
 .program-grid {
   display: grid;
@@ -1297,6 +1401,42 @@ h2.banner-title {
 }
 
 @media (max-width: 900px) {
+  .process-infographic {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 28px;
+  }
+
+  .process-ring-wrap {
+    grid-column: 1;
+    grid-row: auto;
+    order: 0;
+    margin-bottom: 12px;
+  }
+
+  .process-ring-svg {
+    max-width: 260px;
+  }
+
+  .process-node {
+    grid-column: 1;
+    grid-row: auto;
+    align-items: flex-start;
+    text-align: left;
+    padding: 22px 24px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  .process-node p {
+    max-width: none;
+  }
+
+  .process-node-tr { order: 1; }
+  .process-node-br { order: 2; }
+  .process-node-bl { order: 3; }
+  .process-node-tl { order: 4; }
+
   .pillars-grid,
   .program-grid,
   .process-grid {
