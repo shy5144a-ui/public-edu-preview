@@ -722,16 +722,16 @@ h2.banner-title {
 }
 
 .page-about .solution-grid .pillar-card {
-  background: linear-gradient(155deg, rgba(20, 34, 62, 0.92) 0%, rgba(13, 23, 44, 0.96) 100%);
-  border: 1px solid rgba(216, 190, 139, 0.18);
+  background: linear-gradient(155deg, rgba(31, 52, 92, 0.94) 0%, rgba(20, 35, 65, 0.96) 100%);
+  border: 1px solid rgba(216, 190, 139, 0.25);
   padding: 40px 36px;
   transition: transform 0.22s ease, background 0.22s ease, border-color 0.22s ease;
 }
 
 .page-about .solution-grid .pillar-card:hover {
   transform: translateY(-2px);
-  background: linear-gradient(155deg, rgba(25, 42, 76, 0.96) 0%, rgba(16, 28, 54, 0.98) 100%);
-  border: 1px solid rgba(216, 190, 139, 0.34);
+  background: linear-gradient(155deg, rgba(39, 64, 110, 0.96) 0%, rgba(25, 43, 78, 0.98) 100%);
+  border: 1px solid rgba(216, 190, 139, 0.42);
 }
 
 .page-about .process-container {
@@ -1605,16 +1605,16 @@ h2.banner-title {
 }
 
 .page-programs .program-card {
-  background: linear-gradient(155deg, rgba(20, 34, 62, 0.92) 0%, rgba(13, 23, 44, 0.96) 100%);
-  border: 1px solid rgba(216, 190, 139, 0.18);
+  background: linear-gradient(155deg, rgba(31, 52, 92, 0.94) 0%, rgba(20, 35, 65, 0.96) 100%);
+  border: 1px solid rgba(216, 190, 139, 0.25);
   padding: 22px 28px 18px;
   transition: transform 0.22s ease, background 0.22s ease, border-color 0.22s ease;
 }
 
 .page-programs .program-card:hover {
   transform: translateY(-2px);
-  background: linear-gradient(155deg, rgba(25, 42, 76, 0.96) 0%, rgba(16, 28, 54, 0.98) 100%);
-  border: 1px solid rgba(216, 190, 139, 0.34);
+  background: linear-gradient(155deg, rgba(39, 64, 110, 0.96) 0%, rgba(25, 43, 78, 0.98) 100%);
+  border: 1px solid rgba(216, 190, 139, 0.42);
 }
 
 .page-programs .program-icon {
