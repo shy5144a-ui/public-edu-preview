@@ -1,0 +1,4 @@
+# Unused large media & OS files
+images/hero-sky.mp4
+.DS_Store
+Thumbs.db
