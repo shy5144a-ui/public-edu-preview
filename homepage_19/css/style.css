@@ -262,7 +262,7 @@ select {
 .home-hero.has-bg-video {
   position: relative;
   overflow: hidden;
-  min-height: clamp(500px, 70vh, 650px);
+  min-height: clamp(540px, 74vh, 690px);
   padding: 80px 0 72px;
   display: flex;
   align-items: center;
