@@ -632,12 +632,13 @@ h2.banner-title {
 /* Circular 4-Step Process Infographic (about.html) */
 .process-infographic {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 320px minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) 310px minmax(0, 1fr);
   grid-template-rows: auto auto;
-  gap: 44px 36px;
+  row-gap: 64px;
+  column-gap: 44px;
   align-items: center;
-  max-width: 1040px;
-  margin-inline: auto;
+  max-width: 1020px;
+  margin: 12px auto 0;
 }
 
 .process-ring-wrap {
@@ -649,10 +650,10 @@ h2.banner-title {
 }
 
 .process-ring-svg {
-  width: 100%;
-  max-width: 320px;
+  width: 310px;
+  max-width: 100%;
   height: auto;
-  filter: drop-shadow(0 16px 32px rgba(0, 0, 0, 0.32));
+  filter: drop-shadow(0 18px 36px rgba(0, 0, 0, 0.38));
 }
 
 .process-node {
@@ -665,6 +666,8 @@ h2.banner-title {
   grid-row: 1;
   align-items: flex-end;
   text-align: right;
+  align-self: end;
+  padding-bottom: 6px;
 }
 
 .process-node-bl {
@@ -672,6 +675,8 @@ h2.banner-title {
   grid-row: 2;
   align-items: flex-end;
   text-align: right;
+  align-self: start;
+  padding-top: 6px;
 }
 
 .process-node-tr {
@@ -679,6 +684,8 @@ h2.banner-title {
   grid-row: 1;
   align-items: flex-start;
   text-align: left;
+  align-self: end;
+  padding-bottom: 6px;
 }
 
 .process-node-br {
@@ -686,51 +693,53 @@ h2.banner-title {
   grid-row: 2;
   align-items: flex-start;
   text-align: left;
+  align-self: start;
+  padding-top: 6px;
 }
 
 .process-pill {
   display: inline-block;
-  font-size: 0.78rem;
+  font-size: 0.74rem;
   font-weight: 800;
-  letter-spacing: 0.08em;
-  padding: 6px 18px;
+  letter-spacing: 0.1em;
+  padding: 5px 16px;
   border-radius: 999px;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 
 .pill-step-1 {
-  background: linear-gradient(135deg, #e8d4a8 0%, #c9ab72 100%);
+  background: linear-gradient(135deg, #ebd8ae 0%, #c9ab72 100%);
   color: #0a1222;
 }
 
 .pill-step-2 {
-  background: linear-gradient(135deg, #486ca6 0%, #2c4878 100%);
+  background: linear-gradient(135deg, #4e74b0 0%, #2e4d80 100%);
   color: #f8f9fc;
 }
 
 .pill-step-3 {
-  background: linear-gradient(135deg, #2f5678 0%, #1d3852 100%);
+  background: linear-gradient(135deg, #335e82 0%, #1e3c59 100%);
   color: #f8f9fc;
 }
 
 .pill-step-4 {
-  background: linear-gradient(135deg, #9e8557 0%, #6e5a38 100%);
+  background: linear-gradient(135deg, #a88e5e 0%, #735f3c 100%);
   color: #f8f9fc;
 }
 
 .process-node h3 {
-  font-size: 1.18rem;
+  font-size: 1.15rem;
   font-weight: 800;
   color: var(--white);
-  margin-bottom: 10px;
+  margin-bottom: 8px;
   letter-spacing: -0.02em;
 }
 
 .process-node p {
-  font-size: 0.93rem;
+  font-size: 0.91rem;
   color: var(--text-soft);
-  line-height: 1.76;
-  max-width: 300px;
+  line-height: 1.75;
+  max-width: 280px;
 }
 
 /* Programs Grid (programs.html) */
