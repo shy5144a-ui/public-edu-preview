@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>프로그램 | 밸류업컨설팅</title>
   <meta name="description" content="조직활성화, 리더십, 온보딩, 커뮤니케이션, AI·디지털 역량, 특화 프로그램까지 밸류업컨설팅의 맞춤형 교육 과정을 소개합니다." />
-  <link rel="stylesheet" href="css/style.css?v=9" />
+  <link rel="stylesheet" href="css/style.css?v=10" />
 </head>
 
 <body>
@@ -64,81 +64,93 @@
             신입부터 관리자, 리더까지 각 계층에서 요구되는 핵심 역량을 중심으로 단계별 교육 과정을 제공합니다.
           </p>
 
-          <div class="growth-roadmap">
-            <!-- Ascending Curve SVG (Desktop) -->
-            <svg class="growth-curve-svg" viewBox="0 0 1040 300" preserveAspectRatio="none" fill="none" aria-hidden="true">
+          <div class="growth-chart-wrap">
+            <!-- Top Ascending Curve + 4 Halo Nodes + Vertical Dashed Guides -->
+            <svg class="growth-chart-svg" viewBox="0 0 1000 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <defs>
-                <linearGradient id="growthStroke" x1="0%" y1="100%" x2="100%" y2="0%">
-                  <stop offset="0%" stop-color="#4e74b0" stop-opacity="0.7" />
-                  <stop offset="55%" stop-color="#9cb5db" stop-opacity="0.88" />
-                  <stop offset="100%" stop-color="#ebd8ae" stop-opacity="1" />
-                </linearGradient>
-                <linearGradient id="growthFill" x1="0%" y1="0%" x2="0%" y2="100%">
-                  <stop offset="0%" stop-color="#d8be8b" stop-opacity="0.16" />
-                  <stop offset="100%" stop-color="#0a1222" stop-opacity="0" />
+                <linearGradient id="growthCurveGrad" x1="125" y1="178" x2="875" y2="42" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#6e85b2" />
+                  <stop offset="55%" stop-color="#b4b09c" />
+                  <stop offset="100%" stop-color="#e6cfa0" />
                 </linearGradient>
               </defs>
 
-              <!-- Soft luminous area under curve -->
-              <path d="M 40 245 C 240 235, 340 180, 520 132 C 700 84, 830 46, 1000 32 L 1000 300 L 40 300 Z" fill="url(#growthFill)" />
-              <!-- Subtle outer glow -->
-              <path d="M 40 245 C 240 235, 340 180, 520 132 C 700 84, 830 46, 1000 32" stroke="url(#growthStroke)" stroke-width="8" stroke-linecap="round" opacity="0.16" />
-              <!-- Crisp main growth curve -->
-              <path d="M 40 245 C 240 235, 340 180, 520 132 C 700 84, 830 46, 1000 32" stroke="url(#growthStroke)" stroke-width="2.5" stroke-linecap="round" />
+              <!-- Vertical Dashed Lines from each node -->
+              <line x1="125" y1="178" x2="125" y2="214" stroke="rgba(160, 174, 200, 0.36)" stroke-width="1.5" stroke-dasharray="4 8" />
+              <line x1="375" y1="134" x2="375" y2="214" stroke="rgba(160, 174, 200, 0.36)" stroke-width="1.5" stroke-dasharray="4 8" />
+              <line x1="625" y1="82" x2="625" y2="214" stroke="rgba(160, 174, 200, 0.36)" stroke-width="1.5" stroke-dasharray="4 8" />
+              <line x1="875" y1="42" x2="875" y2="214" stroke="rgba(160, 174, 200, 0.36)" stroke-width="1.5" stroke-dasharray="4 8" />
+
+              <!-- Smooth Ascending Curve -->
+              <path d="M 125 178 C 260 174, 310 148, 375 134 C 470 114, 540 100, 625 82 C 725 60, 800 46, 875 42"
+                stroke="url(#growthCurveGrad)" stroke-width="4" stroke-linecap="round" />
+
+              <!-- 4 Halo Nodes -->
+              <circle cx="125" cy="178" r="24" fill="rgba(176, 194, 224, 0.12)" />
+              <circle cx="125" cy="178" r="10" fill="#b9c9e2" />
+
+              <circle cx="375" cy="134" r="24" fill="rgba(176, 194, 224, 0.12)" />
+              <circle cx="375" cy="134" r="10" fill="#b9c9e2" />
+
+              <circle cx="625" cy="82" r="24" fill="rgba(176, 194, 224, 0.12)" />
+              <circle cx="625" cy="82" r="10" fill="#b9c9e2" />
+
+              <circle cx="875" cy="42" r="24" fill="rgba(230, 207, 160, 0.14)" />
+              <circle cx="875" cy="42" r="10" fill="#e6cfa0" />
             </svg>
 
-            <!-- 4 Milestone Nodes along the curve -->
-            <div class="growth-nodes">
-              <article class="growth-node growth-node-1">
-                <div class="growth-dot-wrap" aria-hidden="true">
-                  <span class="growth-dot"></span>
-                </div>
-                <span class="growth-level">LEVEL 01</span>
-                <strong class="growth-en">New Employee</strong>
-                <span class="growth-ko">신입 온보딩</span>
-                <p class="growth-desc">조직 적응 · 업무 기본기<br />기업문화 이해 · 비즈니스 매너</p>
+            <!-- 4 Aligned Level Columns -->
+            <div class="growth-columns">
+              <article class="growth-col">
+                <span class="growth-col-level">LEVEL 01</span>
+                <h3 class="growth-col-ko">신입 온보딩</h3>
+                <span class="growth-col-en">New Employee</span>
+                <ul class="growth-col-list">
+                  <li>조직 적응</li>
+                  <li>업무 기본기</li>
+                  <li>비즈니스 매너</li>
+                </ul>
               </article>
 
-              <article class="growth-node growth-node-2">
-                <div class="growth-dot-wrap" aria-hidden="true">
-                  <span class="growth-dot"></span>
-                </div>
-                <span class="growth-level">LEVEL 02</span>
-                <strong class="growth-en">Staff</strong>
-                <span class="growth-ko">실무 역량</span>
-                <p class="growth-desc">직무 전문성 · 커뮤니케이션<br />업무 개선</p>
+              <article class="growth-col">
+                <span class="growth-col-level">LEVEL 02</span>
+                <h3 class="growth-col-ko">실무 역량</h3>
+                <span class="growth-col-en">Staff</span>
+                <ul class="growth-col-list">
+                  <li>직무 전문성</li>
+                  <li>커뮤니케이션</li>
+                  <li>업무 개선</li>
+                </ul>
               </article>
 
-              <article class="growth-node growth-node-3">
-                <div class="growth-dot-wrap" aria-hidden="true">
-                  <span class="growth-dot"></span>
-                </div>
-                <span class="growth-level">LEVEL 03</span>
-                <strong class="growth-en">Manager</strong>
-                <span class="growth-ko">관리자 리더십</span>
-                <p class="growth-desc">성과관리 · 코칭 및 피드백<br />팀 운영 · 문제 해결</p>
+              <article class="growth-col">
+                <span class="growth-col-level">LEVEL 03</span>
+                <h3 class="growth-col-ko">관리자 리더십</h3>
+                <span class="growth-col-en">Manager</span>
+                <ul class="growth-col-list">
+                  <li>성과관리</li>
+                  <li>코칭·피드백</li>
+                  <li>팀 운영</li>
+                </ul>
               </article>
 
-              <article class="growth-node growth-node-4">
-                <div class="growth-dot-wrap" aria-hidden="true">
-                  <span class="growth-dot growth-dot-peak"></span>
-                </div>
-                <span class="growth-level">LEVEL 04</span>
-                <strong class="growth-en">Executive</strong>
-                <span class="growth-ko">임원리더십</span>
-                <p class="growth-desc">조직 전략 수립 · 의사결정<br />조직문화 구축</p>
+              <article class="growth-col">
+                <span class="growth-col-level">LEVEL 04</span>
+                <h3 class="growth-col-ko">임원 리더십</h3>
+                <span class="growth-col-en">Executive</span>
+                <ul class="growth-col-list">
+                  <li>조직 전략</li>
+                  <li>의사결정</li>
+                  <li>조직문화</li>
+                </ul>
               </article>
             </div>
 
-            <div class="growth-closing-note">
-              <div class="growth-note-rule" aria-hidden="true">
-                <span class="growth-note-emblem">VU</span>
-                <span class="growth-note-line"></span>
-              </div>
-              <p>
-                밸류업컨설팅은 단계별 성장에 맞춘 교육으로<br />
-                <span class="framework-highlight">개인의 역량을 조직의 성과로</span> 연결합니다.
-              </p>
+            <!-- Centered Brand Footer -->
+            <div class="growth-chart-footer">
+              <p class="growth-footer-kicker">단계별 성장에 맞춘 교육</p>
+              <p class="growth-footer-main">개인의 역량을 조직의 성과로.</p>
+              <p class="growth-footer-brand">VALUE UP CONSULTING</p>
             </div>
           </div>
         </div>
