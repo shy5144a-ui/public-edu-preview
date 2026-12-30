@@ -492,6 +492,79 @@ h2.banner-title {
   margin-bottom: 14px;
 }
 
+/* Editorial Philosophy List (about.html) */
+.philosophy-list {
+  max-width: 820px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.philosophy-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+  padding: 40px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.philosophy-item:first-child {
+  padding-top: 12px;
+}
+
+.philosophy-item:last-child {
+  border-bottom: none;
+  padding-bottom: 12px;
+}
+
+.philosophy-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  background: rgba(216, 190, 139, 0.14);
+  color: var(--gold-bright);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.philosophy-body {
+  text-align: left;
+  flex: 1;
+}
+
+.philosophy-en {
+  display: block;
+  font-size: 0.96rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--white);
+  margin-bottom: 6px;
+}
+
+.philosophy-ko {
+  font-size: 1.48rem;
+  font-weight: 800;
+  color: var(--gold-bright);
+  letter-spacing: -0.025em;
+  margin-bottom: 16px;
+  line-height: 1.32;
+}
+
+.philosophy-desc {
+  font-size: 1.02rem;
+  color: rgba(248, 249, 252, 0.88);
+  line-height: 1.82;
+  margin-bottom: 14px;
+}
+
+.philosophy-tags {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  letter-spacing: -0.01em;
+}
+
 /* 4-Step Process (about.html) */
 .process-grid {
   display: grid;
@@ -1256,6 +1329,21 @@ h2.banner-title {
   .process-step,
   .program-card {
     padding: 28px 22px;
+  }
+
+  .philosophy-item {
+    gap: 18px;
+    padding: 30px 0;
+  }
+
+  .philosophy-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+  }
+
+  .philosophy-ko {
+    font-size: 1.24rem;
   }
 
   .program-keywords-box {
