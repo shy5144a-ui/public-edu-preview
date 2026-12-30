@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>프로그램 | 밸류업컨설팅</title>
   <meta name="description" content="조직활성화, 리더십, 온보딩, 커뮤니케이션, AI·디지털 역량, 특화 프로그램까지 밸류업컨설팅의 맞춤형 교육 과정을 소개합니다." />
-  <link rel="stylesheet" href="css/style.css?v=10" />
+  <link rel="stylesheet" href="css/style.css?v=11" />
 </head>
 
 <body>
@@ -51,107 +51,125 @@
       </div>
     </section>
 
-    <!-- Training Framework (계층별 교육 체계 — 우상향 성장 곡선 로드맵) -->
+    <!-- Training Framework (계층별 교육 체계 — S-커브 로드맵 인포그래픽) -->
     <section class="section framework-section">
       <div class="container">
         <div class="framework-aligned-wrap">
-          <div class="framework-head">
-            <h2 class="framework-title">계층별 교육 체계</h2>
-            <span class="framework-sub">| Training Framework</span>
+          <div class="roadmap-header">
+            <h2 class="roadmap-title">계층별 교육 체계</h2>
+            <div class="roadmap-sub-row">
+              <span class="roadmap-sub-line" aria-hidden="true"></span>
+              <span class="roadmap-sub">TRAINING FRAMEWORK</span>
+              <span class="roadmap-sub-line" aria-hidden="true"></span>
+            </div>
+            <p class="roadmap-intro">
+              신입부터 관리자, 리더까지 각 계층에서 요구되는 핵심 역량을 중심으로 단계별 교육 과정을 제공합니다.
+            </p>
           </div>
 
-          <p class="stairs-intro">
-            신입부터 관리자, 리더까지 각 계층에서 요구되는 핵심 역량을 중심으로 단계별 교육 과정을 제공합니다.
-          </p>
-
-          <div class="growth-chart-wrap">
-            <!-- Top Ascending Curve + 4 Halo Nodes + Vertical Dashed Guides -->
-            <svg class="growth-chart-svg" viewBox="0 0 1000 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <div class="road-stage">
+            <!-- Perspective Winding S-Curve Road SVG (Desktop) -->
+            <svg class="road-svg" viewBox="0 0 1000 450" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <defs>
-                <linearGradient id="growthCurveGrad" x1="125" y1="178" x2="875" y2="42" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#6e85b2" />
-                  <stop offset="55%" stop-color="#b4b09c" />
-                  <stop offset="100%" stop-color="#e6cfa0" />
+                <linearGradient id="roadSurface" x1="60" y1="410" x2="920" y2="55" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#3a527a" stop-opacity="0.18" />
+                  <stop offset="30%" stop-color="#2e4874" stop-opacity="0.72" />
+                  <stop offset="72%" stop-color="#1e355c" stop-opacity="0.92" />
+                  <stop offset="100%" stop-color="#c9ab72" stop-opacity="0.92" />
+                </linearGradient>
+                <linearGradient id="roadEdge" x1="60" y1="410" x2="920" y2="55" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#6b89bc" stop-opacity="0.1" />
+                  <stop offset="45%" stop-color="#7fa0d4" stop-opacity="0.55" />
+                  <stop offset="100%" stop-color="#ebd8ae" stop-opacity="0.9" />
+                </linearGradient>
+                <linearGradient id="pinGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#6789be" />
+                  <stop offset="100%" stop-color="#3f5d8f" />
+                </linearGradient>
+                <linearGradient id="pinGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#4d70a8" />
+                  <stop offset="100%" stop-color="#2a4572" />
+                </linearGradient>
+                <linearGradient id="pinGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#2d4875" />
+                  <stop offset="100%" stop-color="#152746" />
+                </linearGradient>
+                <linearGradient id="pinGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f0dca8" />
+                  <stop offset="100%" stop-color="#c7a76c" />
                 </linearGradient>
               </defs>
 
-              <!-- Vertical Dashed Lines from each node -->
-              <line x1="125" y1="178" x2="125" y2="214" stroke="rgba(160, 174, 200, 0.36)" stroke-width="1.5" stroke-dasharray="4 8" />
-              <line x1="375" y1="134" x2="375" y2="214" stroke="rgba(160, 174, 200, 0.36)" stroke-width="1.5" stroke-dasharray="4 8" />
-              <line x1="625" y1="82" x2="625" y2="214" stroke="rgba(160, 174, 200, 0.36)" stroke-width="1.5" stroke-dasharray="4 8" />
-              <line x1="875" y1="42" x2="875" y2="214" stroke="rgba(160, 174, 200, 0.36)" stroke-width="1.5" stroke-dasharray="4 8" />
+              <!-- Winding Perspective Road Body (Wide front -> Tapered S-curve -> Arrowhead) -->
+              <path d="M 48 422 C 195 348, 390 318, 560 278 C 725 240, 828 214, 818 182 C 808 152, 650 154, 656 128 C 662 104, 785 96, 898 70 L 892 52 L 952 54 L 916 100 L 908 82 C 792 110, 622 116, 616 146 C 610 176, 762 174, 768 202 C 774 232, 648 258, 505 292 C 335 332, 185 376, 112 436 Z"
+                fill="url(#roadSurface)" stroke="url(#roadEdge)" stroke-width="1.4" />
 
-              <!-- Smooth Ascending Curve -->
-              <path d="M 125 178 C 260 174, 310 148, 375 134 C 470 114, 540 100, 625 82 C 725 60, 800 46, 875 42"
-                stroke="url(#growthCurveGrad)" stroke-width="4" stroke-linecap="round" />
+              <!-- Dashed Road Centerline -->
+              <path d="M 80 426 C 215 352, 395 316, 545 278 C 685 244, 795 216, 792 190 C 788 164, 636 164, 638 136 C 640 110, 775 102, 902 74"
+                stroke="rgba(248, 249, 252, 0.52)" stroke-width="2" stroke-dasharray="9 9" stroke-linecap="round" />
 
-              <!-- 4 Halo Nodes -->
-              <circle cx="125" cy="178" r="24" fill="rgba(176, 194, 224, 0.12)" />
-              <circle cx="125" cy="178" r="10" fill="#b9c9e2" />
+              <!-- Pin 01 (Bottom-Left) -->
+              <line x1="110" y1="312" x2="110" y2="390" stroke="rgba(248, 249, 252, 0.65)" stroke-width="1.8" />
+              <circle cx="110" cy="390" r="6" fill="#f8f9fc" />
+              <circle cx="110" cy="390" r="11" fill="rgba(248, 249, 252, 0.16)" />
+              <circle cx="110" cy="284" r="28" fill="url(#pinGrad1)" stroke="rgba(255, 255, 255, 0.25)" stroke-width="1.5" />
+              <text x="110" y="285" text-anchor="middle" dominant-baseline="central" fill="#f8f9fc" font-size="16" font-weight="800">01</text>
 
-              <circle cx="375" cy="134" r="24" fill="rgba(176, 194, 224, 0.12)" />
-              <circle cx="375" cy="134" r="10" fill="#b9c9e2" />
+              <!-- Pin 02 (Lower-Mid) -->
+              <line x1="340" y1="254" x2="340" y2="318" stroke="rgba(248, 249, 252, 0.65)" stroke-width="1.8" />
+              <circle cx="340" cy="318" r="6" fill="#f8f9fc" />
+              <circle cx="340" cy="318" r="11" fill="rgba(248, 249, 252, 0.16)" />
+              <circle cx="340" cy="226" r="28" fill="url(#pinGrad2)" stroke="rgba(255, 255, 255, 0.25)" stroke-width="1.5" />
+              <text x="340" y="227" text-anchor="middle" dominant-baseline="central" fill="#f8f9fc" font-size="16" font-weight="800">02</text>
 
-              <circle cx="625" cy="82" r="24" fill="rgba(176, 194, 224, 0.12)" />
-              <circle cx="625" cy="82" r="10" fill="#b9c9e2" />
+              <!-- Pin 03 (Mid-Right) -->
+              <line x1="575" y1="196" x2="575" y2="262" stroke="rgba(248, 249, 252, 0.72)" stroke-width="1.8" />
+              <circle cx="575" cy="262" r="6" fill="#f8f9fc" />
+              <circle cx="575" cy="262" r="11" fill="rgba(248, 249, 252, 0.16)" />
+              <circle cx="575" cy="168" r="28" fill="url(#pinGrad3)" stroke="rgba(216, 190, 139, 0.55)" stroke-width="1.6" />
+              <text x="575" y="169" text-anchor="middle" dominant-baseline="central" fill="#f8f9fc" font-size="16" font-weight="800">03</text>
 
-              <circle cx="875" cy="42" r="24" fill="rgba(230, 207, 160, 0.14)" />
-              <circle cx="875" cy="42" r="10" fill="#e6cfa0" />
+              <!-- Pin 04 (Top-Right Gold Peak) -->
+              <line x1="760" y1="90" x2="760" y2="104" stroke="#ebd8ae" stroke-width="2" />
+              <circle cx="760" cy="104" r="6.5" fill="#ebd8ae" />
+              <circle cx="760" cy="104" r="12" fill="rgba(235, 216, 174, 0.22)" />
+              <circle cx="760" cy="60" r="29" fill="url(#pinGrad4)" stroke="rgba(255, 255, 255, 0.35)" stroke-width="1.5" />
+              <text x="760" y="61" text-anchor="middle" dominant-baseline="central" fill="#0a1222" font-size="16" font-weight="900">04</text>
             </svg>
 
-            <!-- 4 Aligned Level Columns -->
-            <div class="growth-columns">
-              <article class="growth-col">
-                <span class="growth-col-level">LEVEL 01</span>
-                <h3 class="growth-col-ko">신입 온보딩</h3>
-                <span class="growth-col-en">New Employee</span>
-                <ul class="growth-col-list">
-                  <li>조직 적응</li>
-                  <li>업무 기본기</li>
-                  <li>비즈니스 매너</li>
-                </ul>
+            <!-- 4 Callout Cards Positioned Along the Road -->
+            <div class="road-callouts">
+              <article class="road-callout road-callout-1">
+                <span class="road-badge">01 · New Employee</span>
+                <h3>신입 온보딩</h3>
+                <p>조직 적응 · 업무 기본기<br />비즈니스 매너</p>
               </article>
 
-              <article class="growth-col">
-                <span class="growth-col-level">LEVEL 02</span>
-                <h3 class="growth-col-ko">실무 역량</h3>
-                <span class="growth-col-en">Staff</span>
-                <ul class="growth-col-list">
-                  <li>직무 전문성</li>
-                  <li>커뮤니케이션</li>
-                  <li>업무 개선</li>
-                </ul>
+              <article class="road-callout road-callout-2">
+                <span class="road-badge">02 · Staff</span>
+                <h3>실무 역량</h3>
+                <p>직무 전문성 · 커뮤니케이션<br />업무 개선</p>
               </article>
 
-              <article class="growth-col">
-                <span class="growth-col-level">LEVEL 03</span>
-                <h3 class="growth-col-ko">관리자 리더십</h3>
-                <span class="growth-col-en">Manager</span>
-                <ul class="growth-col-list">
-                  <li>성과관리</li>
-                  <li>코칭·피드백</li>
-                  <li>팀 운영</li>
-                </ul>
+              <article class="road-callout road-callout-3">
+                <span class="road-badge">03 · Manager</span>
+                <h3>관리자 리더십</h3>
+                <p>성과관리 · 코칭·피드백<br />팀 운영</p>
               </article>
 
-              <article class="growth-col">
-                <span class="growth-col-level">LEVEL 04</span>
-                <h3 class="growth-col-ko">임원 리더십</h3>
-                <span class="growth-col-en">Executive</span>
-                <ul class="growth-col-list">
-                  <li>조직 전략</li>
-                  <li>의사결정</li>
-                  <li>조직문화</li>
-                </ul>
+              <article class="road-callout road-callout-4">
+                <span class="road-badge road-badge-gold">04 · Executive</span>
+                <h3>임원 리더십</h3>
+                <p>조직 전략 · 의사결정<br />조직문화</p>
               </article>
             </div>
+          </div>
 
-            <!-- Centered Brand Footer -->
-            <div class="growth-chart-footer">
-              <p class="growth-footer-kicker">단계별 성장에 맞춘 교육</p>
-              <p class="growth-footer-main">개인의 역량을 조직의 성과로.</p>
-              <p class="growth-footer-brand">VALUE UP CONSULTING</p>
-            </div>
+          <!-- Centered Brand Footer -->
+          <div class="growth-chart-footer">
+            <p class="growth-footer-kicker">단계별 성장에 맞춘 교육</p>
+            <p class="growth-footer-main">개인의 역량을 조직의 성과로.</p>
+            <p class="growth-footer-brand">VALUE UP CONSULTING</p>
           </div>
         </div>
       </div>
