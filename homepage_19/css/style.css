@@ -675,6 +675,10 @@ h2.banner-title {
 }
 
 /* About Page Final Visual Polish (scoped to .page-about) */
+.page-about .page-banner {
+  padding-bottom: 66px;
+}
+
 .page-about .philosophy-container {
   width: min(100% - 64px, 1400px);
 }
@@ -692,7 +696,15 @@ h2.banner-title {
 .page-about .philosophy-icon {
   width: 112px;
   height: 112px;
-  margin-bottom: 32px;
+  margin-bottom: 27px;
+}
+
+.page-about .philosophy-ko {
+  margin-bottom: 20px;
+}
+
+.page-about .philosophy-tags {
+  text-align: center;
 }
 
 .page-about .philosophy-icon svg {
@@ -2389,10 +2401,14 @@ h2.banner-title {
     width: calc(100% - 40px);
   }
 
+  .page-about .page-banner {
+    padding-bottom: 40px;
+  }
+
   .page-about .philosophy-icon {
     width: 96px;
     height: 96px;
-    margin-bottom: 24px;
+    margin-bottom: 22px;
   }
 
   .page-about .philosophy-icon svg {
