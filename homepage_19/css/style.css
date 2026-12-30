@@ -1421,30 +1421,35 @@ h2.banner-title {
 }
 
 .page-programs .growth-chart-footer {
-  max-width: 980px;
-  margin: 26px auto 0;
-  padding-top: 22px;
+  max-width: 1340px;
+  margin: 34px auto 0;
+  padding-top: 28px;
   border-top: 1px solid rgba(216, 190, 139, 0.24);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
 }
 
 .page-programs .growth-footer-kicker {
   font-size: 0.96rem;
-  margin-bottom: 6px;
+  margin-bottom: 10px;
 }
 
 .page-programs .growth-footer-main {
   font-size: clamp(1.3rem, 2.1vw, 1.65rem);
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .page-programs .growth-footer-brand {
   font-size: 0.8rem;
+  margin: 0;
 }
 
 /* Premium Ascending Growth Curve Infographic (programs.html) */
 .page-programs .growth-curve-stage {
   width: 100%;
-  max-width: 980px;
+  max-width: 1340px;
   margin: 0 auto;
 }
 
@@ -1496,7 +1501,7 @@ h2.banner-title {
   text-align: center;
   background: transparent;
   border: none;
-  padding: 0 16px;
+  padding: 0 24px;
 }
 
 .page-programs .growth-stage-icon {
@@ -1559,10 +1564,11 @@ h2.banner-title {
 }
 
 .page-programs .growth-divider {
-  width: 100%;
+  width: 180px;
+  max-width: 100%;
   height: 1px;
   background: rgba(216, 190, 139, 0.24);
-  margin-bottom: 11px;
+  margin-bottom: 14px;
 }
 
 .page-programs .growth-stage-exec .growth-divider {
@@ -1571,10 +1577,10 @@ h2.banner-title {
 
 .page-programs .growth-desc {
   width: 100%;
-  text-align: left;
+  text-align: center;
   font-size: 0.95rem;
   color: rgba(240, 244, 252, 0.9);
-  line-height: 1.74;
+  line-height: 1.8;
 }
 
 .page-programs .chapter-programs {
@@ -2494,7 +2500,12 @@ h2.banner-title {
   }
 
   .page-programs .growth-divider {
+    width: 100%;
     margin-bottom: 14px;
+  }
+
+  .page-programs .growth-desc {
+    text-align: left;
   }
 
   .page-programs .growth-chart-footer {
