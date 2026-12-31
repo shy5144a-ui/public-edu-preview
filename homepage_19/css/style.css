@@ -2717,3 +2717,51 @@ h2.banner-title {
     gap: 14px 20px;
   }
 }
+
+/* ==========================================================================
+   Mobile Semantic Line-Break Utility & About Page Mobile Refinement
+   ========================================================================== */
+.mobile-br {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .page-about .mobile-br {
+    display: inline;
+  }
+
+  .page-about .container,
+  .page-about .philosophy-container,
+  .page-about .chapter-solution .container,
+  .page-about .process-container {
+    width: calc(100% - 48px);
+  }
+
+  .page-about .banner-title,
+  .page-about .section-title,
+  .page-about .home-cta-copy {
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    text-wrap: balance;
+  }
+
+  .page-about .home-cta-copy {
+    line-height: 1.65;
+  }
+
+  .page-about .chapter-tone-deep {
+    padding-bottom: 44px;
+  }
+
+  .page-about .process-node-tl {
+    padding-bottom: 8px;
+  }
+
+  .page-about .chapter-cta-band {
+    padding: 48px 0 72px;
+  }
+
+  .page-about .home-cta-wrap {
+    margin-top: 0;
+  }
+}
