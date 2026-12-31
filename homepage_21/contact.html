@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>교육문의 | 밸류업컨설팅</title>
+  <meta name="description" content="밸류업컨설팅에 기업 맞춤형 교육 및 컨설팅을 문의해 보세요." />
+  <link rel="stylesheet" href="css/style.css?v=70" />
+</head>
+
+<body class="page-contact">
+  <a class="skip-link" href="#main-content">본문 바로가기</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="밸류업컨설팅 홈">
+        <img src="images/brand-logo-dark.png" alt="VU 밸류업컨설팅" />
+      </a>
+      <nav class="main-nav" aria-label="주 메뉴">
+        <a href="index.html" class="nav-link">HOME</a>
+        <a href="about.html" class="nav-link">회사소개</a>
+        <a href="programs.html" class="nav-link">프로그램</a>
+        <a href="contact.html" class="nav-link active">교육문의</a>
+      </nav>
+      <button id="menuToggle" class="menu-toggle" aria-label="메뉴 열기" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <nav id="mobileNav" class="mobile-nav" aria-label="모바일 메뉴">
+    <a href="index.html">HOME</a>
+    <a href="about.html">회사소개</a>
+    <a href="programs.html">프로그램</a>
+    <a href="contact.html" class="active">교육문의</a>
+  </nav>
+
+  <main id="main-content">
+    <section class="page-banner contact-hero-banner">
+      <div class="container">
+        <h1 class="banner-title">조직에 필요한 교육,<br class="mobile-br" /> 함께 설계합니다.</h1>
+        <h2 class="banner-title">모든 조직에는 각기 다른<br class="mobile-br" /> 교육의 답이 있습니다.</h2>
+        <p class="banner-desc contact-hero-sub">
+          밸류업컨설팅은 정해진 교육을 제공하기보다<br />조직의 특성과 현장의 요구를 기반으로<br />실질적인 변화와 성장을 이끌어낼 수 있는 맞춤형 교육을 설계합니다.
+        </p>
+      </div>
+    </section>
+
+    <section id="inquiry-section" class="section contact-dark-section chapter-tone-soft">
+      <div class="container">
+        <div class="contact-dark-wrapper">
+
+          <p class="contact-intro-sub">아래 정보를 남겨주시면 귀사에 맞는 최적의 프로그램을 제안드리겠습니다.</p>
+
+          <form id="inquiryForm" class="contact-underline-form" novalidate>
+            <div class="form-row-2col">
+              <div class="form-group">
+                <label for="company" class="form-label">회사명 <span class="req">*</span></label>
+                <input type="text" id="company" name="company" class="form-line-input" autocomplete="organization"
+                  placeholder="기업 또는 기관명을 입력해 주세요" required />
+              </div>
+
+              <div class="form-group">
+                <label for="manager" class="form-label">담당자명 <span class="req">*</span></label>
+                <input type="text" id="manager" name="manager" class="form-line-input" autocomplete="name"
+                  placeholder="담당자 성함 및 직급" required />
+              </div>
+            </div>
+
+            <div class="form-row-2col">
+              <div class="form-group">
+                <span class="form-label">연락처 <span class="req">*</span></span>
+                <div class="phone-triple">
+                  <input type="tel" id="phone1" name="phone1" class="form-line-input" maxlength="3" inputmode="numeric"
+                    placeholder="010" aria-label="연락처 앞자리" required />
+                  <span class="phone-dash">-</span>
+                  <input type="tel" id="phone2" name="phone2" class="form-line-input" maxlength="4" inputmode="numeric"
+                    placeholder="0000" aria-label="연락처 중간자리" required />
+                  <span class="phone-dash">-</span>
+                  <input type="tel" id="phone3" name="phone3" class="form-line-input" maxlength="4" inputmode="numeric"
+                    placeholder="0000" aria-label="연락처 뒷자리" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">이메일 <span class="req">*</span></label>
+                <input type="email" id="email" name="email" class="form-line-input" autocomplete="email"
+                  placeholder="name@company.co.kr" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <span class="form-label">문의 유형 <span class="req">*</span></span>
+              <div class="checkbox-stack">
+                <label class="checkbox-item">
+                  <input type="checkbox" name="inquiryType" value="리더십" />
+                  <span>리더십</span>
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" name="inquiryType" value="커뮤니케이션" />
+                  <span>커뮤니케이션</span>
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" name="inquiryType" value="AI·디지털 역량" />
+                  <span>AI·디지털 역량</span>
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" name="inquiryType" value="직무 전문" />
+                  <span>직무 전문</span>
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" name="inquiryType" value="조직문화" />
+                  <span>조직문화</span>
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" name="inquiryType" value="온보딩" />
+                  <span>온보딩</span>
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" name="inquiryType" value="힐링" />
+                  <span>힐링</span>
+                </label>
+                <label class="checkbox-item checkbox-other">
+                  <input type="checkbox" name="inquiryType" value="기타" id="inquiryOtherCheck" />
+                  <span>기타:</span>
+                  <input type="text" id="inquiryOtherText" class="form-inline-input" placeholder="직접입력" />
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="schedule" class="form-label">교육 예정 시기 <span class="req">*</span></label>
+              <input type="text" id="schedule" name="schedule" class="form-line-input"
+                placeholder="예: 2026년 하반기 / 협의 가능" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">문의 내용(교육 목적, 요청 사항 자유롭게 작성) <span class="req">*</span></label>
+              <textarea id="message" name="message" class="form-line-textarea" rows="3"
+                placeholder="교육 대상, 인원, 희망 주제 등 참고 사항을 자유롭게 남겨주세요" required></textarea>
+            </div>
+
+            <div class="form-group">
+              <span class="form-label">개인정보 수집 및 이용 동의 <span class="req">*</span></span>
+              <div class="privacy-dark-box" tabindex="0">
+                <strong>[개인정보 수집 및 이용에 대한 동의]</strong><br /><br />
+                밸류업컨설팅은 문의 대응 및 맞춤형 교육 제안 제공을 위해 아래와 같이 개인정보를 수집·이용합니다.<br /><br />
+                1. 수집 항목<br />
+                - 필수항목: 회사명, 담당자명, 연락처, 이메일, 문의 내용<br />
+                2. 수집 목적<br />
+                - 교육 및 컨설팅 문의 확인, 제안서 작성 및 회신<br />
+                3. 보유 및 이용 기간<br />
+                - 문의 처리 완료 후 1년 (관계 법령에 따라 보존이 필요한 경우 해당 기간 동안 보관)
+              </div>
+              <label class="checkbox-item">
+                <input type="checkbox" id="privacyAgree" name="privacyAgree" required />
+                <span>개인정보 수집 및 이용에 동의합니다.</span>
+              </label>
+            </div>
+
+            <div id="formError" class="form-error" role="alert"></div>
+
+            <div class="form-submit-wrap">
+              <button type="submit" class="btn btn-champagne btn-pill btn-submit-min">제안 요청하기</button>
+            </div>
+          </form>
+
+          <div id="formSuccess" class="form-success" aria-live="polite">
+            <div class="form-success-icon">✓</div>
+            <h3>교육 문의가 정상적으로 접수되었습니다</h3>
+            <p>
+              남겨주신 내용을 바탕으로 담당 컨설턴트가 검토 후<br />
+              영업일 기준 1~2일 이내에 회신드리겠습니다.
+            </p>
+            <a href="index.html" class="btn btn-outline-blue btn-pill">홈으로 돌아가기</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-brand">밸류업컨설팅 (ValueUp Consulting)</p>
+          <p class="footer-meta">
+            <span class="footer-meta-item">상호명: 밸류업컨설팅</span><span class="footer-meta-sep" aria-hidden="true"> &nbsp;|&nbsp; </span><span class="footer-meta-item">이메일: <span class="footer-email">contact@valueupconsulting.co.kr</span></span><br class="footer-meta-br" />
+            기업교육 · 조직문화 컨설팅 · 리더십 · 생성형 AI 맞춤 교육
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">HOME</a>
+          <a href="about.html">회사소개</a>
+          <a href="programs.html">프로그램</a>
+          <a href="contact.html">교육문의</a>
+        </div>
+      </div>
+      <p class="footer-copy">© 2026 ValueUp Consulting. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=2"></script>
+</body>
+
+</html>
