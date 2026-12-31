@@ -2821,3 +2821,24 @@ h2.banner-title {
     word-break: break-word;
   }
 }
+
+/* ==========================================================================
+   Tablet Landscape Vertical Spacing Optimization (About & Programs only)
+   Protects PC (>= 1201px mouse), Tablet Portrait, and Mobile (<= 640px)
+   ========================================================================== */
+@media (min-width: 769px) and (max-width: 1200px) and (orientation: landscape) and (max-height: 860px),
+       (min-width: 1201px) and (max-width: 1280px) and (orientation: landscape) and (max-height: 860px) and (hover: none) and (pointer: coarse) {
+  .page-about .page-banner {
+    padding-top: 80px;
+    padding-bottom: 58px;
+  }
+
+  .page-programs .page-banner {
+    padding-top: 96px;
+    padding-bottom: 84px;
+  }
+
+  .page-programs .framework-section {
+    padding-top: 88px;
+  }
+}
