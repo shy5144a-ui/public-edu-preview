@@ -41,6 +41,14 @@
   --cta-pt: 20px;
   --cta-pb: 144px;
 
+  /* Mobile Shared CTA Tokens (<= 640px) */
+  --cta-mobile-pt: 48px;
+  --cta-mobile-pb: 68px;
+  --cta-mobile-copy-size: 1.02rem;
+  --cta-mobile-copy-mb: 22px;
+  --cta-mobile-btn-min-w: 208px;
+  --cta-mobile-btn-min-h: 48px;
+
   /* Reusable Navy Card Surface (About Solution + Programs Cards) */
   --card-navy-bg: linear-gradient(155deg, rgba(23, 37, 64, 0.94) 0%, rgba(15, 25, 46, 0.97) 100%);
   --card-navy-bg-hover: linear-gradient(155deg, rgba(28, 45, 78, 0.96) 0%, rgba(18, 30, 56, 0.98) 100%);
@@ -2692,24 +2700,6 @@ h2.banner-title {
     line-height: 1.7;
   }
 
-  .page-home .section-compact-top {
-    padding: 48px 0 64px;
-  }
-
-  .page-home .home-cta-wrap {
-    margin-top: 0;
-  }
-
-  .page-home .home-cta-copy {
-    font-size: 0.98rem;
-    margin-bottom: 20px;
-  }
-
-  .page-home .home-cta-wrap .btn {
-    min-height: 48px;
-    padding: 14px 32px;
-  }
-
   .page-home .footer-links {
     flex-wrap: wrap;
     gap: 14px 20px;
@@ -2717,15 +2707,43 @@ h2.banner-title {
 }
 
 /* ==========================================================================
-   Mobile Semantic Line-Break Utility & About Page Mobile Refinement
+   Shared Mobile CTA & Semantic Line-Break Utility (HOME / About / Programs)
    ========================================================================== */
 .mobile-br {
   display: none;
 }
 
 @media (max-width: 640px) {
-  .page-about .mobile-br {
+  .mobile-br {
     display: inline;
+  }
+
+  .page-home .section-compact-top,
+  .chapter-cta-band {
+    padding: var(--cta-mobile-pt) 0 var(--cta-mobile-pb);
+  }
+
+  .home-cta-wrap {
+    margin-top: 0;
+    text-align: center;
+  }
+
+  .home-cta-copy {
+    font-size: var(--cta-mobile-copy-size);
+    font-weight: 600;
+    line-height: 1.65;
+    margin-bottom: var(--cta-mobile-copy-mb);
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    text-wrap: balance;
+  }
+
+  .home-cta-wrap .btn {
+    min-width: var(--cta-mobile-btn-min-w);
+    min-height: var(--cta-mobile-btn-min-h);
+    padding: 14px 32px;
+    font-size: 0.94rem;
+    border-radius: 999px;
   }
 
   .page-about main .container,
@@ -2737,15 +2755,10 @@ h2.banner-title {
   }
 
   .page-about .banner-title,
-  .page-about .section-title,
-  .page-about .home-cta-copy {
+  .page-about .section-title {
     word-break: keep-all;
     overflow-wrap: break-word;
     text-wrap: balance;
-  }
-
-  .page-about .home-cta-copy {
-    line-height: 1.65;
   }
 
   .page-about .chapter-tone-deep {
@@ -2754,13 +2767,5 @@ h2.banner-title {
 
   .page-about .process-node-tl {
     padding-bottom: 8px;
-  }
-
-  .page-about .chapter-cta-band {
-    padding: 48px 0 72px;
-  }
-
-  .page-about .home-cta-wrap {
-    margin-top: 0;
   }
 }
