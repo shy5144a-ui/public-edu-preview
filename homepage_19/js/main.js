@@ -1,16 +1,54 @@
 document.addEventListener('DOMContentLoaded', () => {
-  // Mobile menu toggle
+  // Mobile menu toggle (shared across all pages — fixed overlay below sticky header)
   const menuToggle = document.getElementById('menuToggle');
   const mobileNav = document.getElementById('mobileNav');
   if (menuToggle && mobileNav) {
-    const closeMobileNav = () => {
-      mobileNav.classList.remove('open');
-      menuToggle.setAttribute('aria-expanded', 'false');
+    const HAMBURGER_SVG =
+      '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">' +
+      '<line x1="3" y1="6" x2="21" y2="6"></line>' +
+      '<line x1="3" y1="12" x2="21" y2="12"></line>' +
+      '<line x1="3" y1="18" x2="21" y2="18"></line>' +
+      '</svg>';
+    const CLOSE_SVG =
+      '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">' +
+      '<line x1="5" y1="5" x2="19" y2="19"></line>' +
+      '<line x1="19" y1="5" x2="5" y2="19"></line>' +
+      '</svg>';
+
+    const backdrop = document.createElement('div');
+    backdrop.className = 'mobile-nav-backdrop';
+    backdrop.setAttribute('aria-hidden', 'true');
+    mobileNav.parentNode.insertBefore(backdrop, mobileNav);
+
+    menuToggle.setAttribute('aria-controls', 'mobileNav');
+    mobileNav.setAttribute('aria-hidden', 'true');
+
+    const setMenuState = (isOpen) => {
+      mobileNav.classList.toggle('open', isOpen);
+      backdrop.classList.toggle('open', isOpen);
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.setAttribute('aria-label', isOpen ? '메뉴 닫기' : '메뉴 열기');
+      menuToggle.innerHTML = isOpen ? CLOSE_SVG : HAMBURGER_SVG;
+      mobileNav.setAttribute('aria-hidden', String(!isOpen));
     };
 
-    menuToggle.addEventListener('click', () => {
-      const isOpen = mobileNav.classList.toggle('open');
-      menuToggle.setAttribute('aria-expanded', String(isOpen));
+    const closeMobileNav = () => setMenuState(false);
+
+    menuToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      setMenuState(!mobileNav.classList.contains('open'));
+    });
+
+    backdrop.addEventListener('click', closeMobileNav);
+
+    document.addEventListener('click', (e) => {
+      if (
+        mobileNav.classList.contains('open') &&
+        !mobileNav.contains(e.target) &&
+        !menuToggle.contains(e.target)
+      ) {
+        closeMobileNav();
+      }
     });
 
     mobileNav.querySelectorAll('a').forEach((link) => {
@@ -23,6 +61,20 @@ document.addEventListener('DOMContentLoaded', () => {
         menuToggle.focus();
       }
     });
+
+    window.addEventListener('pageshow', closeMobileNav);
+
+    const desktopMq = window.matchMedia('(min-width: 641px)');
+    const handleViewportChange = (e) => {
+      if (e.matches && mobileNav.classList.contains('open')) {
+        closeMobileNav();
+      }
+    };
+    if (desktopMq.addEventListener) {
+      desktopMq.addEventListener('change', handleViewportChange);
+    } else if (desktopMq.addListener) {
+      desktopMq.addListener(handleViewportChange);
+    }
   }
 
   // Contact form handling (contact.html)

@@ -155,7 +155,7 @@ select {
 .site-header {
   position: sticky;
   top: 0;
-  z-index: 100;
+  z-index: 120;
   height: var(--header-height);
   background: rgba(10, 18, 34, 0.9);
   backdrop-filter: blur(14px);
@@ -231,17 +231,49 @@ select {
   cursor: pointer;
 }
 
+.mobile-nav-backdrop {
+  display: none;
+  position: fixed;
+  top: var(--header-height);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 105;
+  background: rgba(4, 8, 18, 0.48);
+}
+
+.mobile-nav-backdrop.open {
+  display: block;
+}
+
 .mobile-nav {
   display: none;
+  position: fixed;
+  top: var(--header-height);
+  left: 0;
+  right: 0;
+  z-index: 115;
+  max-height: calc(100vh - var(--header-height));
+  max-height: calc(100dvh - var(--header-height));
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
   flex-direction: column;
   background: var(--royal-deep);
   border-bottom: 1px solid var(--line);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
   padding: 12px 24px 20px;
   gap: 10px;
 }
 
 .mobile-nav.open {
   display: flex;
+}
+
+@media (min-width: 641px) {
+  .mobile-nav,
+  .mobile-nav-backdrop {
+    display: none !important;
+  }
 }
 
 .mobile-nav a {
