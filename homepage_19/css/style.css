@@ -2806,4 +2806,18 @@ h2.banner-title {
   .page-about .process-node-tl {
     padding-bottom: 8px;
   }
+
+  .footer-meta-sep,
+  .footer-meta-br {
+    display: none;
+  }
+
+  .footer-meta-item {
+    display: block;
+  }
+
+  .footer-email {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
 }
