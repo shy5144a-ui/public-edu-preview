@@ -799,6 +799,12 @@ h2.banner-title {
   padding-bottom: 66px;
 }
 
+@media (min-width: 1025px) {
+  .page-about .page-banner {
+    padding-top: 92px;
+  }
+}
+
 .page-about .philosophy-container {
   width: min(100% - var(--container-gutter-wide), var(--container-wide));
 }
